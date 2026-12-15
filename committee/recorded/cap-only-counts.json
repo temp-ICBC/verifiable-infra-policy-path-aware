@@ -1,0 +1,26 @@
+[
+  {
+    "draws": 8,
+    "seats": 10,
+    "labels": 16,
+    "constraints": 38735,
+    "inputs": 242,
+    "outputs": 1
+  },
+  {
+    "draws": 8,
+    "seats": 25,
+    "labels": 16,
+    "constraints": 80983,
+    "inputs": 602,
+    "outputs": 1
+  },
+  {
+    "draws": 8,
+    "seats": 50,
+    "labels": 16,
+    "constraints": 151311,
+    "inputs": 1202,
+    "outputs": 1
+  }
+]

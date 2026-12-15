@@ -1,0 +1,668 @@
+{
+  "active": 1000,
+  "certifiedEnrollmentSessions": 17,
+  "enrolled": 100,
+  "enrollmentRowsMs": [
+    {
+      "enrollment": 1638.837324
+    },
+    {
+      "enrollment": 1560.971573
+    },
+    {
+      "enrollment": 1556.272129
+    },
+    {
+      "enrollment": 1580.537072
+    },
+    {
+      "enrollment": 1659.130391
+    },
+    {
+      "enrollment": 1771.026432
+    },
+    {
+      "enrollment": 1698.793273
+    },
+    {
+      "enrollment": 1958.688849
+    },
+    {
+      "enrollment": 1837.719307
+    },
+    {
+      "enrollment": 1570.505545
+    },
+    {
+      "enrollment": 1451.459051
+    },
+    {
+      "enrollment": 1602.269115
+    },
+    {
+      "enrollment": 1730.987793
+    },
+    {
+      "enrollment": 1660.421235
+    },
+    {
+      "enrollment": 1730.262012
+    },
+    {
+      "enrollment": 1711.068995
+    },
+    {
+      "enrollment": 1812.884346
+    },
+    {
+      "enrollment": 1572.110731
+    },
+    {
+      "enrollment": 1775.316166
+    },
+    {
+      "enrollment": 1724.761158
+    },
+    {
+      "enrollment": 1722.147646
+    },
+    {
+      "enrollment": 1698.849785
+    },
+    {
+      "enrollment": 1590.492985
+    },
+    {
+      "enrollment": 1582.683073
+    },
+    {
+      "enrollment": 1698.724252
+    },
+    {
+      "enrollment": 1728.235779
+    },
+    {
+      "enrollment": 1646.47678
+    },
+    {
+      "enrollment": 1470.479157
+    },
+    {
+      "enrollment": 1569.34295
+    },
+    {
+      "enrollment": 1680.870996
+    }
+  ],
+  "node": "v22.10.0",
+  "policy": "members-3",
+  "proofRowsMs": [
+    {
+      "audit": 1224.299965,
+      "logCold": 453.195651,
+      "logWarm": 19.198024,
+      "proofBridgeCold": 762.230694,
+      "prove": 2013.349339,
+      "proverBridgeCold": 2699.088167,
+      "selfCheck": 15.142276,
+      "verifyWarm": 11.354252,
+      "witness": 127.206877
+    },
+    {
+      "audit": 1259.588993,
+      "logCold": 471.232269,
+      "logWarm": 18.67465,
+      "proofBridgeCold": 779.524522,
+      "prove": 1997.750129,
+      "proverBridgeCold": 2665.861692,
+      "selfCheck": 16.568285,
+      "verifyWarm": 12.965759,
+      "witness": 132.787494
+    },
+    {
+      "audit": 1222.403333,
+      "logCold": 447.093746,
+      "logWarm": 18.408544,
+      "proofBridgeCold": 767.417831,
+      "prove": 2083.07073,
+      "proverBridgeCold": 2775.371131,
+      "selfCheck": 16.417757,
+      "verifyWarm": 12.163786,
+      "witness": 139.8776
+    },
+    {
+      "audit": 1458.662517,
+      "logCold": 517.15657,
+      "logWarm": 18.673522,
+      "proofBridgeCold": 932.093079,
+      "prove": 2040.446642,
+      "proverBridgeCold": 2753.3894,
+      "selfCheck": 17.919608,
+      "verifyWarm": 11.565129,
+      "witness": 135.448453
+    },
+    {
+      "audit": 1497.649527,
+      "logCold": 564.394644,
+      "logWarm": 18.340294,
+      "proofBridgeCold": 918.785368,
+      "prove": 2342.841662,
+      "proverBridgeCold": 3138.633491,
+      "selfCheck": 23.752254,
+      "verifyWarm": 12.092852,
+      "witness": 138.4298
+    },
+    {
+      "audit": 1431.25797,
+      "logCold": 513.804584,
+      "logWarm": 18.312827,
+      "proofBridgeCold": 907.516828,
+      "prove": 2142.379536,
+      "proverBridgeCold": 3283.151292,
+      "selfCheck": 19.933497,
+      "verifyWarm": 12.133115,
+      "witness": 137.948833
+    },
+    {
+      "audit": 1360.912396,
+      "logCold": 548.158658,
+      "logWarm": 18.566653,
+      "proofBridgeCold": 802.851495,
+      "prove": 2264.768493,
+      "proverBridgeCold": 3067.509173,
+      "selfCheck": 22.690903,
+      "verifyWarm": 9.926607,
+      "witness": 161.745026
+    },
+    {
+      "audit": 1174.001206,
+      "logCold": 444.296336,
+      "logWarm": 17.569088,
+      "proofBridgeCold": 722.096086,
+      "prove": 1880.506931,
+      "proverBridgeCold": 2546.925277,
+      "selfCheck": 15.32411,
+      "verifyWarm": 10.635315,
+      "witness": 126.0508
+    },
+    {
+      "audit": 1238.68146,
+      "logCold": 444.465735,
+      "logWarm": 17.780027,
+      "proofBridgeCold": 785.762828,
+      "prove": 1880.664138,
+      "proverBridgeCold": 2521.404865,
+      "selfCheck": 16.404448,
+      "verifyWarm": 11.04633,
+      "witness": 122.018508
+    },
+    {
+      "audit": 1316.398433,
+      "logCold": 485.895648,
+      "logWarm": 17.739311,
+      "proofBridgeCold": 822.239018,
+      "prove": 1851.370286,
+      "proverBridgeCold": 2497.696351,
+      "selfCheck": 17.650229,
+      "verifyWarm": 10.681023,
+      "witness": 126.101145
+    },
+    {
+      "audit": 1266.749419,
+      "logCold": 481.588568,
+      "logWarm": 17.69137,
+      "proofBridgeCold": 776.735575,
+      "prove": 2105.71793,
+      "proverBridgeCold": 2821.919757,
+      "selfCheck": 17.910341,
+      "verifyWarm": 13.7623,
+      "witness": 155.997887
+    },
+    {
+      "audit": 1215.000695,
+      "logCold": 444.934571,
+      "logWarm": 17.943878,
+      "proofBridgeCold": 761.356963,
+      "prove": 1899.43066,
+      "proverBridgeCold": 2592.52272,
+      "selfCheck": 16.526871,
+      "verifyWarm": 12.039514,
+      "witness": 135.661872
+    },
+    {
+      "audit": 1257.844337,
+      "logCold": 470.744775,
+      "logWarm": 18.163173,
+      "proofBridgeCold": 778.270069,
+      "prove": 1867.578739,
+      "proverBridgeCold": 2491.338784,
+      "selfCheck": 17.378554,
+      "verifyWarm": 9.889807,
+      "witness": 124.65878
+    },
+    {
+      "audit": 1307.536714,
+      "logCold": 496.438236,
+      "logWarm": 17.885844,
+      "proofBridgeCold": 802.032618,
+      "prove": 1999.860472,
+      "proverBridgeCold": 2690.250561,
+      "selfCheck": 18.968356,
+      "verifyWarm": 10.013299,
+      "witness": 138.643435
+    },
+    {
+      "audit": 1501.429096,
+      "logCold": 568.198,
+      "logWarm": 17.433979,
+      "proofBridgeCold": 921.72462,
+      "prove": 2157.633211,
+      "proverBridgeCold": 2890.404628,
+      "selfCheck": 18.173136,
+      "verifyWarm": 9.413816,
+      "witness": 140.735509
+    },
+    {
+      "audit": 1387.163306,
+      "logCold": 516.295961,
+      "logWarm": 17.994584,
+      "proofBridgeCold": 860.815083,
+      "prove": 2221.350687,
+      "proverBridgeCold": 2956.735809,
+      "selfCheck": 17.628379,
+      "verifyWarm": 10.028582,
+      "witness": 147.286223
+    },
+    {
+      "audit": 1414.509147,
+      "logCold": 550.85912,
+      "logWarm": 18.128869,
+      "proofBridgeCold": 853.656732,
+      "prove": 2155.639659,
+      "proverBridgeCold": 2925.371649,
+      "selfCheck": 22.297363,
+      "verifyWarm": 10.219149,
+      "witness": 146.790627
+    },
+    {
+      "audit": 1426.586833,
+      "logCold": 565.943745,
+      "logWarm": 18.241407,
+      "proofBridgeCold": 849.27856,
+      "prove": 2252.216116,
+      "proverBridgeCold": 2990.491838,
+      "selfCheck": 17.754726,
+      "verifyWarm": 10.071396,
+      "witness": 138.393627
+    },
+    {
+      "audit": 1288.2958,
+      "logCold": 484.065613,
+      "logWarm": 17.622761,
+      "proofBridgeCold": 794.633024,
+      "prove": 2158.924226,
+      "proverBridgeCold": 3063.381136,
+      "selfCheck": 15.198005,
+      "verifyWarm": 8.433241,
+      "witness": 176.250969
+    },
+    {
+      "audit": 1278.312191,
+      "logCold": 486.937118,
+      "logWarm": 17.568181,
+      "proofBridgeCold": 782.022549,
+      "prove": 2002.250989,
+      "proverBridgeCold": 2711.147247,
+      "selfCheck": 16.529525,
+      "verifyWarm": 10.247162,
+      "witness": 137.084092
+    },
+    {
+      "audit": 1367.285743,
+      "logCold": 536.838494,
+      "logWarm": 17.531952,
+      "proofBridgeCold": 820.560026,
+      "prove": 2082.710641,
+      "proverBridgeCold": 2802.297713,
+      "selfCheck": 18.064792,
+      "verifyWarm": 11.616941,
+      "witness": 141.533655
+    },
+    {
+      "audit": 1364.566958,
+      "logCold": 497.818997,
+      "logWarm": 17.845159,
+      "proofBridgeCold": 856.302718,
+      "prove": 2082.357875,
+      "proverBridgeCold": 2827.195101,
+      "selfCheck": 15.378408,
+      "verifyWarm": 10.242671,
+      "witness": 145.53005
+    },
+    {
+      "audit": 1404.743759,
+      "logCold": 556.885765,
+      "logWarm": 17.852634,
+      "proofBridgeCold": 838.338466,
+      "prove": 2096.597081,
+      "proverBridgeCold": 2854.07865,
+      "selfCheck": 17.315241,
+      "verifyWarm": 9.840093,
+      "witness": 149.882386
+    },
+    {
+      "audit": 1392.9627,
+      "logCold": 543.445254,
+      "logWarm": 17.718578,
+      "proofBridgeCold": 839.967931,
+      "prove": 2172.007069,
+      "proverBridgeCold": 2917.013808,
+      "selfCheck": 18.876708,
+      "verifyWarm": 10.278624,
+      "witness": 142.743953
+    },
+    {
+      "audit": 1434.137939,
+      "logCold": 541.8702,
+      "logWarm": 17.557286,
+      "proofBridgeCold": 880.600559,
+      "prove": 2184.005051,
+      "proverBridgeCold": 2913.530945,
+      "selfCheck": 17.033399,
+      "verifyWarm": 11.383027,
+      "witness": 154.459552
+    },
+    {
+      "audit": 1404.322574,
+      "logCold": 556.571746,
+      "logWarm": 19.037235,
+      "proofBridgeCold": 837.69098,
+      "prove": 2142.589533,
+      "proverBridgeCold": 2937.682487,
+      "selfCheck": 18.29968,
+      "verifyWarm": 9.83101,
+      "witness": 149.826086
+    },
+    {
+      "audit": 1354.594913,
+      "logCold": 514.666117,
+      "logWarm": 17.386467,
+      "proofBridgeCold": 830.283139,
+      "prove": 2108.082552,
+      "proverBridgeCold": 2851.766822,
+      "selfCheck": 17.726769,
+      "verifyWarm": 9.507534,
+      "witness": 142.680284
+    },
+    {
+      "audit": 1378.612462,
+      "logCold": 514.440199,
+      "logWarm": 17.651845,
+      "proofBridgeCold": 854.830256,
+      "prove": 2107.388939,
+      "proverBridgeCold": 2825.459217,
+      "selfCheck": 17.19441,
+      "verifyWarm": 8.931244,
+      "witness": 140.099538
+    },
+    {
+      "audit": 1300.420559,
+      "logCold": 485.871211,
+      "logWarm": 18.417142,
+      "proofBridgeCold": 805.329956,
+      "prove": 2070.515824,
+      "proverBridgeCold": 2801.118044,
+      "selfCheck": 14.780457,
+      "verifyWarm": 8.540521,
+      "witness": 145.943344
+    },
+    {
+      "audit": 1304.664992,
+      "logCold": 487.545762,
+      "logWarm": 17.665275,
+      "proofBridgeCold": 807.749938,
+      "prove": 2021.453282,
+      "proverBridgeCold": 2741.144201,
+      "selfCheck": 16.431604,
+      "verifyWarm": 9.808389,
+      "witness": 137.831665
+    }
+  ],
+  "proofSamples": 30,
+  "repeats": 30,
+  "serializationRowsBytes": [
+    {
+      "log": 41951,
+      "proof": 726,
+      "receipt": 2525
+    },
+    {
+      "log": 41954,
+      "proof": 724,
+      "receipt": 2524
+    },
+    {
+      "log": 41958,
+      "proof": 722,
+      "receipt": 2521
+    },
+    {
+      "log": 41944,
+      "proof": 722,
+      "receipt": 2519
+    },
+    {
+      "log": 41942,
+      "proof": 723,
+      "receipt": 2520
+    },
+    {
+      "log": 41946,
+      "proof": 723,
+      "receipt": 2521
+    },
+    {
+      "log": 41955,
+      "proof": 723,
+      "receipt": 2523
+    },
+    {
+      "log": 41950,
+      "proof": 724,
+      "receipt": 2523
+    },
+    {
+      "log": 41939,
+      "proof": 722,
+      "receipt": 2521
+    },
+    {
+      "log": 41955,
+      "proof": 721,
+      "receipt": 2521
+    },
+    {
+      "log": 41958,
+      "proof": 723,
+      "receipt": 2523
+    },
+    {
+      "log": 41950,
+      "proof": 723,
+      "receipt": 2522
+    },
+    {
+      "log": 41951,
+      "proof": 724,
+      "receipt": 2524
+    },
+    {
+      "log": 41945,
+      "proof": 724,
+      "receipt": 2521
+    },
+    {
+      "log": 41948,
+      "proof": 723,
+      "receipt": 2520
+    },
+    {
+      "log": 41946,
+      "proof": 723,
+      "receipt": 2520
+    },
+    {
+      "log": 41955,
+      "proof": 723,
+      "receipt": 2522
+    },
+    {
+      "log": 41951,
+      "proof": 723,
+      "receipt": 2522
+    },
+    {
+      "log": 41954,
+      "proof": 721,
+      "receipt": 2519
+    },
+    {
+      "log": 41958,
+      "proof": 725,
+      "receipt": 2525
+    },
+    {
+      "log": 41944,
+      "proof": 721,
+      "receipt": 2520
+    },
+    {
+      "log": 41942,
+      "proof": 721,
+      "receipt": 2521
+    },
+    {
+      "log": 41946,
+      "proof": 724,
+      "receipt": 2522
+    },
+    {
+      "log": 41955,
+      "proof": 719,
+      "receipt": 2519
+    },
+    {
+      "log": 41950,
+      "proof": 723,
+      "receipt": 2520
+    },
+    {
+      "log": 41939,
+      "proof": 725,
+      "receipt": 2522
+    },
+    {
+      "log": 41955,
+      "proof": 722,
+      "receipt": 2520
+    },
+    {
+      "log": 41958,
+      "proof": 724,
+      "receipt": 2523
+    },
+    {
+      "log": 41950,
+      "proof": 725,
+      "receipt": 2522
+    },
+    {
+      "log": 41951,
+      "proof": 722,
+      "receipt": 2522
+    }
+  ],
+  "snarkjs": "0.7.5",
+  "stage": "protocol",
+  "summaryBytes": {
+    "log": {
+      "median": 41950.5,
+      "p10": 41942.0,
+      "p90": 41958.0
+    },
+    "proof": {
+      "median": 723.0,
+      "p10": 721.0,
+      "p90": 725.0
+    },
+    "receipt": {
+      "median": 2521.5,
+      "p10": 2519.9,
+      "p90": 2524.0
+    }
+  },
+  "summaryMs": {
+    "audit": {
+      "median": 1357.754,
+      "p10": 1224.11,
+      "p90": 1436.59
+    },
+    "enrollment": {
+      "median": 1670.646,
+      "p10": 1560.502,
+      "p90": 1779.073
+    },
+    "logCold": {
+      "median": 505.812,
+      "p10": 446.878,
+      "p90": 557.637
+    },
+    "logWarm": {
+      "median": 17.869,
+      "p10": 17.555,
+      "p90": 18.674
+    },
+    "proofBridgeCold": {
+      "median": 821.4,
+      "p10": 766.899,
+      "p90": 908.644
+    },
+    "prove": {
+      "median": 2089.834,
+      "p10": 1880.648,
+      "p90": 2224.437
+    },
+    "proverBridgeCold": {
+      "median": 2823.689,
+      "p10": 2544.373,
+      "p90": 3063.794
+    },
+    "selfCheck": {
+      "median": 17.503,
+      "p10": 15.311,
+      "p90": 20.17
+    },
+    "verifyWarm": {
+      "median": 10.245,
+      "p10": 9.366,
+      "p90": 12.136
+    },
+    "witness": {
+      "median": 139.989,
+      "p10": 126.096,
+      "p90": 154.613
+    }
+  },
+  "system": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+    "go": "go1.26.4",
+    "kernel": "6.8.0-155-generic",
+    "machine": "x86_64",
+    "nativeSha256": "97a18a3b5908ed6ad89f9158d0f2fa2b34e4eeb9fbe1226d73137e42e978d8e4",
+    "os": "Linux",
+    "python": "3.12.3"
+  },
+  "verificationKeySha256": "87f348d416d3b83ae2a46138ab2a08b62db7b88951fa9d7442041bae6990af2a",
+  "verifierWarmupMs": 275.787531,
+  "workload": "concentrated"
+}

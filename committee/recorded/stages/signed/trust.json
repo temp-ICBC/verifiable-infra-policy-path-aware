@@ -1,0 +1,13 @@
+{
+  "epoch": 1797331884,
+  "roots": [
+    {
+      "isd": 1,
+      "sha256": "10b8f644cea0f92230be022c4c1403da925d91f9a16fcd5dade612bbd1e90e09"
+    },
+    {
+      "isd": 2,
+      "sha256": "ab370e07d6e97ea07b9c4df7645743a55cde3667b86a8c48d59aae408fadd704"
+    }
+  ]
+}

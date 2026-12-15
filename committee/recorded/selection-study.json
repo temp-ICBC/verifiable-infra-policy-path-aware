@@ -1,0 +1,500 @@
+{
+  "balanced": {
+    "both": {
+      "allocations": 121,
+      "budget95": 350,
+      "budgets": [
+        {
+          "budget": 1,
+          "expectedDecisions": 0.9999999999999996,
+          "expectedFailures": 0.9914581109672191,
+          "indexBits": 0.07096383487360407,
+          "prefixAucMedian": 0.52,
+          "success": 0.008541889032780414,
+          "winsAucMedian": 0.5120833333333333,
+          "winsModelAucMedian": 0.5120833333333333
+        },
+        {
+          "budget": 8,
+          "expectedDecisions": 7.764869753113912,
+          "expectedFailures": 7.69854309732882,
+          "indexBits": 0.5510249349750186,
+          "prefixAucMedian": 0.6519791666666667,
+          "success": 0.06632665578509211,
+          "winsAucMedian": 0.6330208333333334,
+          "winsModelAucMedian": 0.6330208333333334
+        },
+        {
+          "budget": 44,
+          "expectedDecisions": 36.806574652630204,
+          "expectedFailures": 36.492176976270684,
+          "indexBits": 2.611935685912232,
+          "prefixAucMedian": 0.7871874999999999,
+          "success": 0.31439767635951565,
+          "winsAucMedian": 0.7809375000000001,
+          "winsModelAucMedian": 0.7809375000000001
+        },
+        {
+          "budget": 350,
+          "expectedDecisions": 111.25611561746048,
+          "expectedFailures": 110.30577822363794,
+          "indexBits": 7.895160617356071,
+          "prefixAucMedian": 0.9141666666666667,
+          "success": 0.9503373938225358,
+          "winsAucMedian": 0.9128125,
+          "winsModelAucMedian": 0.9128125
+        }
+      ],
+      "cap": 3,
+      "classSizes": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "committees": 147862742500,
+      "example": [
+        2,
+        11,
+        26,
+        35,
+        39,
+        58,
+        64,
+        71,
+        84,
+        98
+      ],
+      "group": 4,
+      "quartets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "winInclusion": [
+        0.1300005138211203,
+        0.12068417099730178,
+        0.1401595638603822,
+        0.16900455839982814,
+        0.05458628295089279,
+        0.0723793047460891,
+        0.09921826656231539,
+        0.07423644093440239,
+        0.0840254941166129,
+        0.05570540361105503
+      ]
+    },
+    "cap": {
+      "allocations": 203,
+      "budget95": 198,
+      "budgets": [
+        {
+          "budget": 1,
+          "expectedDecisions": 1.0000000000000009,
+          "expectedFailures": 0.9849647608464239,
+          "indexBits": 0.11257339143646951,
+          "prefixAucMedian": 0.5259375,
+          "success": 0.015035239153576963,
+          "winsAucMedian": 0.5033333333333334,
+          "winsModelAucMedian": 0.5033333333333334
+        },
+        {
+          "budget": 8,
+          "expectedDecisions": 7.591437496367451,
+          "expectedFailures": 7.477298418090135,
+          "indexBits": 0.8545938648440644,
+          "prefixAucMedian": 0.6079166666666667,
+          "success": 0.11413907827731606,
+          "winsAucMedian": 0.6000000000000001,
+          "winsModelAucMedian": 0.6000000000000001
+        },
+        {
+          "budget": 44,
+          "expectedDecisions": 32.359672731570896,
+          "expectedFailures": 31.873137313120246,
+          "indexBits": 3.6428381051671757,
+          "prefixAucMedian": 0.6607291666666666,
+          "success": 0.48653541845065107,
+          "winsAucMedian": 0.6584375,
+          "winsModelAucMedian": 0.6584375
+        },
+        {
+          "budget": 350,
+          "expectedDecisions": 66.17918334542188,
+          "expectedFailures": 65.18416349683504,
+          "indexBits": 7.450015111690054,
+          "prefixAucMedian": 0.6953125,
+          "success": 0.9950198485868345,
+          "winsAucMedian": 0.6891666666666667,
+          "winsModelAucMedian": 0.6891666666666667
+        }
+      ],
+      "cap": 3,
+      "classSizes": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "committees": 260264642500,
+      "example": [
+        12,
+        21,
+        35,
+        37,
+        40,
+        51,
+        62,
+        75,
+        86,
+        98
+      ],
+      "group": 0,
+      "quartets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "winInclusion": [
+        0.10463389202011948,
+        0.08009181462287948,
+        0.12063518193793842,
+        0.16630955739598782,
+        0.0688089912174682,
+        0.09508561079325249,
+        0.12255222105323046,
+        0.08510166243576478,
+        0.0950141162566867,
+        0.061766952266672184
+      ]
+    }
+  },
+  "coloring": {
+    "fixture": {
+      "noQuartet": 959,
+      "threeColorable": 959,
+      "trials": 1023,
+      "uncertifiedAfterCap": 0
+    },
+    "reference": {
+      "noQuartet": 7006,
+      "threeColorable": 6900,
+      "trials": 10000,
+      "uncertifiedAfterCap": 1
+    }
+  },
+  "concentrated": {
+    "both": {
+      "allocations": 121,
+      "budget95": 28,
+      "budgets": [
+        {
+          "budget": 1,
+          "expectedDecisions": 0.9999999999999998,
+          "expectedFailures": 0.8955451716057384,
+          "indexBits": 0.4829600577295529,
+          "prefixAucMedian": 0.6938920454545454,
+          "success": 0.10445482839426135,
+          "winsAucMedian": 0.6609848484848485,
+          "winsModelAucMedian": 0.6609848484848485
+        },
+        {
+          "budget": 8,
+          "expectedDecisions": 5.612820789929886,
+          "expectedFailures": 5.0265345575100175,
+          "indexBits": 2.710768252730173,
+          "prefixAucMedian": 0.8884943181818181,
+          "success": 0.5862862324198688,
+          "winsAucMedian": 0.8773674242424243,
+          "winsModelAucMedian": 0.8773674242424243
+        },
+        {
+          "budget": 44,
+          "expectedDecisions": 9.498884922088886,
+          "expectedFailures": 8.506680527615254,
+          "indexBits": 4.587582010338429,
+          "prefixAucMedian": 0.9403409090909091,
+          "success": 0.9922043944736313,
+          "winsAucMedian": 0.9332386363636364,
+          "winsModelAucMedian": 0.9332386363636364
+        },
+        {
+          "budget": 350,
+          "expectedDecisions": 9.573516278496312,
+          "expectedFailures": 8.573516278496312,
+          "indexBits": 4.623625974537394,
+          "prefixAucMedian": 0.9408143939393939,
+          "success": 1.0,
+          "winsAucMedian": 0.935842803030303,
+          "winsModelAucMedian": 0.935842803030303
+        }
+      ],
+      "cap": 3,
+      "classSizes": [
+        22,
+        22,
+        22,
+        22,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "committees": 1808145403724,
+      "example": [
+        2,
+        15,
+        23,
+        55,
+        58,
+        59,
+        72,
+        76,
+        79,
+        88
+      ],
+      "group": 4,
+      "quartets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "winInclusion": [
+        0.10438806570492552,
+        0.10474849330917559,
+        0.10906853360013458,
+        0.11009999920470312,
+        0.05729239525020671,
+        0.06291700214910653,
+        0.044891882480702396,
+        0.03382150448080598,
+        0.06048028140589326,
+        0.029240924224958234
+      ]
+    },
+    "cap": {
+      "allocations": 198,
+      "budget95": 28,
+      "budgets": [
+        {
+          "budget": 1,
+          "expectedDecisions": 1.0000000000000002,
+          "expectedFailures": 0.8953136788873629,
+          "indexBits": 0.4836772460314901,
+          "prefixAucMedian": 0.6922348484848485,
+          "success": 0.10468632111263731,
+          "winsAucMedian": 0.65625,
+          "winsModelAucMedian": 0.65625
+        },
+        {
+          "budget": 8,
+          "expectedDecisions": 5.608574181650725,
+          "expectedFailures": 5.02143318388639,
+          "indexBits": 2.7127397143441403,
+          "prefixAucMedian": 0.8873106060606061,
+          "success": 0.5871409977643347,
+          "winsAucMedian": 0.8728693181818181,
+          "winsModelAucMedian": 0.8728693181818181
+        },
+        {
+          "budget": 44,
+          "expectedDecisions": 9.478722319885865,
+          "expectedFailures": 8.486429751368771,
+          "indexBits": 4.584642307579611,
+          "prefixAucMedian": 0.9453125,
+          "success": 0.992292568517094,
+          "winsAucMedian": 0.9393939393939394,
+          "winsModelAucMedian": 0.9393939393939394
+        },
+        {
+          "budget": 350,
+          "expectedDecisions": 9.552346375072723,
+          "expectedFailures": 8.552346375072723,
+          "indexBits": 4.620252587834061,
+          "prefixAucMedian": 0.9457859848484849,
+          "success": 1.0,
+          "winsAucMedian": 0.9393939393939394,
+          "winsModelAucMedian": 0.9393939393939394
+        }
+      ],
+      "cap": 3,
+      "classSizes": [
+        22,
+        22,
+        22,
+        22,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "committees": 1812152614316,
+      "example": [
+        2,
+        15,
+        33,
+        46,
+        49,
+        52,
+        68,
+        79,
+        81,
+        88
+      ],
+      "group": 0,
+      "quartets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "winInclusion": [
+        0.10434205590094296,
+        0.10452958440009659,
+        0.10907767994728697,
+        0.11013554938767268,
+        0.05819915002898816,
+        0.063884969719119,
+        0.04522955532800808,
+        0.033927680728593895,
+        0.06055803770005414,
+        0.02926704049924551
+      ]
+    }
+  },
+  "rounds": 100,
+  "seed": 20261215,
+  "threeQuartets": {
+    "allocations": 451,
+    "budget95": 143,
+    "budgets": [
+      {
+        "budget": 1,
+        "expectedDecisions": 0.999999999999998,
+        "expectedFailures": 0.9791884308361681,
+        "indexBits": 0.1459733423511905,
+        "prefixAucMedian": 0.5695238095238095,
+        "success": 0.02081156916382987,
+        "winsAucMedian": 0.5445238095238096,
+        "winsModelAucMedian": 0.5445238095238096
+      },
+      {
+        "budget": 8,
+        "expectedDecisions": 7.440910283503464,
+        "expectedFailures": 7.286053264496479,
+        "indexBits": 1.0861745442183475,
+        "prefixAucMedian": 0.7086904761904762,
+        "success": 0.15485701900698556,
+        "winsAucMedian": 0.7027380952380953,
+        "winsModelAucMedian": 0.7027380952380953
+      },
+      {
+        "budget": 44,
+        "expectedDecisions": 29.00387112692362,
+        "expectedFailures": 28.40025505694684,
+        "indexBits": 4.23379200952024,
+        "prefixAucMedian": 0.8238095238095238,
+        "success": 0.6036160699767803,
+        "winsAucMedian": 0.8170238095238096,
+        "winsModelAucMedian": 0.8170238095238096
+      },
+      {
+        "budget": 350,
+        "expectedDecisions": 48.01965554585089,
+        "expectedFailures": 47.02029116323512,
+        "indexBits": 7.00958961858075,
+        "prefixAucMedian": 0.864047619047619,
+        "success": 0.9993643826157642,
+        "winsAucMedian": 0.8614285714285714,
+        "winsModelAucMedian": 0.8614285714285714
+      }
+    ],
+    "cap": 3,
+    "classSizes": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "committees": 360254702500,
+    "example": [
+      0,
+      30,
+      39,
+      42,
+      58,
+      63,
+      66,
+      72,
+      83,
+      97
+    ],
+    "group": 4,
+    "quartets": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        8
+      ],
+      [
+        3,
+        5,
+        6,
+        8
+      ]
+    ],
+    "winInclusion": [
+      0.10580009014594334,
+      0.08390992134238692,
+      0.0972664818997054,
+      0.18260210635279633,
+      0.0646094827866959,
+      0.09354719665317901,
+      0.11709103922106333,
+      0.07345420425150453,
+      0.13313729055348,
+      0.04858218679324526
+    ]
+  },
+  "traces": 30
+}

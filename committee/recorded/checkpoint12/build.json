@@ -1,0 +1,16 @@
+{
+  "budget": 12,
+  "dimensions": {
+    "non-linear constraints": 69287,
+    "linear constraints": 0,
+    "public inputs": 362,
+    "private inputs": 240,
+    "public outputs": 1,
+    "wires": 69458,
+    "labels": 195773
+  },
+  "phaseOneSHA256": "7694cf48142b7a5d23de803a3932d30f3e77f8abec72e337f7bde8dd639c78fc",
+  "provingKeyBytes": 85565444,
+  "verificationKeySHA256": "96761a0ae98b46597434aba1c8526344afa9b8e06a02d6b0b4922665a74f4fce",
+  "circuitSHA256": "58a3b41389d88465e80c114636389322f371cf263fac2a9b30f09b9fcc49c773"
+}

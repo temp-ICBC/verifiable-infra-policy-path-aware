@@ -1,0 +1,833 @@
+{
+  "metadata": {
+    "snapshotUTC": "2026-11-08T17:59:57",
+    "resources": 49,
+    "responses": 49,
+    "records": 16177,
+    "retainedRecords": 16152,
+    "distinctPairs": 10808,
+    "eligiblePairs": 739,
+    "distinctASes": 172,
+    "distinctPaths": 1827,
+    "menuSizeHistogram": {
+      "2": 485,
+      "3": 178,
+      "4": 61,
+      "5": 12,
+      "6": 2,
+      "7": 1
+    },
+    "orderedMenusSHA256": "e79b50cd45d515673a977fb0c10969511127f4ac40f7b8b6215cbdf4b98f024a"
+  },
+  "study": {
+    "trials": 10000,
+    "seed": 20261215,
+    "n": 10,
+    "limit": 3,
+    "groupSize": 4,
+    "rows": [
+      {
+        "mode": "union",
+        "routes": 1,
+        "cap": 7471,
+        "disjoint": 9978,
+        "both": 7471,
+        "meanSize": 3.349120433017591,
+        "capWilson95": [
+          0.7384867652151033,
+          0.7555234627901084
+        ],
+        "wilson95": [
+          0.7384867652151033,
+          0.7555234627901084
+        ],
+        "byEight": 0.9999832663517845,
+        "byEight95": [
+          0.9999781249335018,
+          0.9999872386246018
+        ],
+        "leaveOnePrefixOut": {
+          "clusters": 46,
+          "estimable": 46,
+          "minTrials": 7402,
+          "minPass": 0.7285416123141143,
+          "maxPass": 0.7735752619473549
+        }
+      },
+      {
+        "mode": "union",
+        "routes": 2,
+        "cap": 1615,
+        "disjoint": 8565,
+        "both": 1615,
+        "meanSize": 4.740189445196211,
+        "capWilson95": [
+          0.1544176959432807,
+          0.16884227095366733
+        ],
+        "wilson95": [
+          0.1544176959432807,
+          0.16884227095366733
+        ],
+        "byEight": 0.7556431401403236,
+        "byEight95": [
+          0.7386352071764373,
+          0.7722451770586218
+        ],
+        "leaveOnePrefixOut": {
+          "clusters": 46,
+          "estimable": 46,
+          "minTrials": 7402,
+          "minPass": 0.1347802786709539,
+          "maxPass": 0.18016866854076155
+        }
+      },
+      {
+        "mode": "union",
+        "routes": null,
+        "cap": 667,
+        "disjoint": 7255,
+        "both": 666,
+        "meanSize": 5.350473612990528,
+        "capWilson95": [
+          0.06197435120405561,
+          0.07175842178397271
+        ],
+        "wilson95": [
+          0.0618777910438563,
+          0.07165505874384619
+        ],
+        "byEight": 0.42384097062701265,
+        "byEight95": [
+          0.4001048648740121,
+          0.44833554591395597
+        ],
+        "leaveOnePrefixOut": {
+          "clusters": 46,
+          "estimable": 46,
+          "minTrials": 7402,
+          "minPass": 0.05292068595927117,
+          "maxPass": 0.07534337911721563
+        }
+      },
+      {
+        "mode": "intersection",
+        "routes": 1,
+        "cap": 7471,
+        "disjoint": 9978,
+        "both": 7471,
+        "meanSize": 3.349120433017591,
+        "capWilson95": [
+          0.7384867652151033,
+          0.7555234627901084
+        ],
+        "wilson95": [
+          0.7384867652151033,
+          0.7555234627901084
+        ],
+        "byEight": 0.9999832663517845,
+        "byEight95": [
+          0.9999781249335018,
+          0.9999872386246018
+        ],
+        "leaveOnePrefixOut": {
+          "clusters": 46,
+          "estimable": 46,
+          "minTrials": 7402,
+          "minPass": 0.7285416123141143,
+          "maxPass": 0.7735752619473549
+        }
+      },
+      {
+        "mode": "intersection",
+        "routes": 2,
+        "cap": 9830,
+        "disjoint": 10000,
+        "both": 9830,
+        "meanSize": 2.5723951285520976,
+        "capWilson95": [
+          0.9802745688771926,
+          0.9853544886967338
+        ],
+        "wilson95": [
+          0.9802745688771926,
+          0.9853544886967338
+        ],
+        "byEight": 0.999999999999993,
+        "byEight95": [
+          0.9999999999999771,
+          0.9999999999999979
+        ],
+        "leaveOnePrefixOut": {
+          "clusters": 46,
+          "estimable": 46,
+          "minTrials": 7402,
+          "minPass": 0.9815975463395119,
+          "maxPass": 0.9848202065447306
+        }
+      },
+      {
+        "mode": "intersection",
+        "routes": null,
+        "cap": 9832,
+        "disjoint": 10000,
+        "both": 9832,
+        "meanSize": 2.554803788903924,
+        "capWilson95": [
+          0.9804891359689958,
+          0.9855397680055822
+        ],
+        "wilson95": [
+          0.9804891359689958,
+          0.9855397680055822
+        ],
+        "byEight": 0.9999999999999937,
+        "byEight95": [
+          0.999999999999979,
+          0.9999999999999981
+        ],
+        "leaveOnePrefixOut": {
+          "clusters": 46,
+          "estimable": 46,
+          "minTrials": 7402,
+          "minPass": 0.9817308974529937,
+          "maxPass": 0.9850690556177678
+        }
+      }
+    ],
+    "equalLength": {
+      "eligiblePairs": 356,
+      "shortest": 2380,
+      "unionTwo": 681
+    },
+    "concentration": {
+      "labels": [
+        {
+          "asn": 1299,
+          "menus": 337,
+          "capFailures": 7517,
+          "newlyFailed": 5135
+        },
+        {
+          "asn": 3356,
+          "menus": 270,
+          "capFailures": 5257,
+          "newlyFailed": 3851
+        }
+      ],
+      "capFailures": 9333,
+      "capFailuresWithTop": 8745,
+      "newlyFailed": 6805,
+      "newlyFailedWithTop": 6275
+    },
+    "replay": {
+      "targetASN": 1299,
+      "positives": 337,
+      "firstSeed": 20261216,
+      "rounds": 1000,
+      "blocks": 10,
+      "rows": [
+        {
+          "mode": "union",
+          "routes": 1,
+          "budget": 1,
+          "calibration": {
+            "positive": 0.6866258741258742,
+            "negative": 0.7980974854361773,
+            "joint": 0.7471
+          },
+          "stoppingEntropyBits": 0.815842243713,
+          "meanPass": 0.7497,
+          "meanRejects": 0.2503,
+          "median": {
+            "passRate": 0.754,
+            "rejects": 0.246,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.6448654354341055,
+            "ratio": 0.7107470806206357,
+            "likelihood": 0.7171025436615144
+          },
+          "quartiles": {
+            "frequency": [
+              0.62000827,
+              0.64486544,
+              0.65715193
+            ],
+            "ratio": [
+              0.70521189,
+              0.71074708,
+              0.72154436
+            ],
+            "likelihood": [
+              0.70883251,
+              0.71710254,
+              0.72841929
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              0.05827779,
+              0.0690114,
+              0.08447285
+            ],
+            "likelihood": [
+              0.06510751,
+              0.07224264,
+              0.08318201
+            ]
+          }
+        },
+        {
+          "mode": "union",
+          "routes": 1,
+          "budget": 8,
+          "calibration": {
+            "positive": 0.6866258741258742,
+            "negative": 0.7980974854361773,
+            "joint": 0.7471
+          },
+          "stoppingEntropyBits": 1.091993831744,
+          "meanPass": 0.9999,
+          "meanRejects": 0.3312,
+          "median": {
+            "passRate": 1.0,
+            "rejects": 0.3235,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.66209014275802,
+            "ratio": 0.7262076117926688,
+            "likelihood": 0.7320592881290875
+          },
+          "quartiles": {
+            "frequency": [
+              0.63965041,
+              0.66209014,
+              0.67274717
+            ],
+            "ratio": [
+              0.71484381,
+              0.72620761,
+              0.73793957
+            ],
+            "likelihood": [
+              0.71910385,
+              0.73205929,
+              0.73829019
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              0.06158285,
+              0.0734772,
+              0.07803435
+            ],
+            "likelihood": [
+              0.06590933,
+              0.07363406,
+              0.08080794
+            ]
+          }
+        },
+        {
+          "mode": "union",
+          "routes": 1,
+          "budget": 32,
+          "calibration": {
+            "positive": 0.6866258741258742,
+            "negative": 0.7980974854361773,
+            "joint": 0.7471
+          },
+          "stoppingEntropyBits": 1.092012105091,
+          "meanPass": 1.0,
+          "meanRejects": 0.3314,
+          "median": {
+            "passRate": 1.0,
+            "rejects": 0.3235,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.66209014275802,
+            "ratio": 0.7262076117926688,
+            "likelihood": 0.7316440793067305
+          },
+          "quartiles": {
+            "frequency": [
+              0.63952493,
+              0.66209014,
+              0.67274717
+            ],
+            "ratio": [
+              0.71484381,
+              0.72620761,
+              0.73771628
+            ],
+            "likelihood": [
+              0.71910385,
+              0.73164408,
+              0.73827819
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              0.06158285,
+              0.0734772,
+              0.07803435
+            ],
+            "likelihood": [
+              0.06590933,
+              0.07363406,
+              0.08080794
+            ]
+          }
+        },
+        {
+          "mode": "union",
+          "routes": 2,
+          "budget": 1,
+          "calibration": {
+            "positive": 0.1032124125874126,
+            "negative": 0.21069611385591033,
+            "joint": 0.1615
+          },
+          "stoppingEntropyBits": 0.637885985045,
+          "meanPass": 0.1569,
+          "meanRejects": 0.8431,
+          "median": {
+            "passRate": 0.1535,
+            "rejects": 0.8465,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.7433917209206194,
+            "ratio": 0.7579203389580289,
+            "likelihood": 0.7637092726279582
+          },
+          "quartiles": {
+            "frequency": [
+              0.73403753,
+              0.74339172,
+              0.75879043
+            ],
+            "ratio": [
+              0.74685272,
+              0.75792034,
+              0.77407473
+            ],
+            "likelihood": [
+              0.75219507,
+              0.76370927,
+              0.77557779
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              0.00966237,
+              0.01271462,
+              0.01603167
+            ],
+            "likelihood": [
+              0.01327838,
+              0.01669509,
+              0.01925185
+            ]
+          }
+        },
+        {
+          "mode": "union",
+          "routes": 2,
+          "budget": 8,
+          "calibration": {
+            "positive": 0.1032124125874126,
+            "negative": 0.21069611385591033,
+            "joint": 0.1615
+          },
+          "stoppingEntropyBits": 2.984607856292,
+          "meanPass": 0.7375,
+          "meanRejects": 4.0598,
+          "median": {
+            "passRate": 0.7364999999999999,
+            "rejects": 4.093,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.8888642839216381,
+            "ratio": 0.89832181820866,
+            "likelihood": 0.896648065311425
+          },
+          "quartiles": {
+            "frequency": [
+              0.88552416,
+              0.88886428,
+              0.8953397
+            ],
+            "ratio": [
+              0.89411437,
+              0.89832182,
+              0.90553353
+            ],
+            "likelihood": [
+              0.89348971,
+              0.89664807,
+              0.90584263
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              0.00784652,
+              0.00963838,
+              0.0122016
+            ],
+            "likelihood": [
+              0.00724309,
+              0.00899066,
+              0.01096705
+            ]
+          }
+        },
+        {
+          "mode": "union",
+          "routes": 2,
+          "budget": 32,
+          "calibration": {
+            "positive": 0.1032124125874126,
+            "negative": 0.21069611385591033,
+            "joint": 0.1615
+          },
+          "stoppingEntropyBits": 3.935676280741,
+          "meanPass": 0.9947,
+          "meanRejects": 5.485,
+          "median": {
+            "passRate": 0.995,
+            "rejects": 5.515499999999999,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.9122986698554705,
+            "ratio": 0.9196746239130755,
+            "likelihood": 0.9192225076398424
+          },
+          "quartiles": {
+            "frequency": [
+              0.90704028,
+              0.91229867,
+              0.91449835
+            ],
+            "ratio": [
+              0.91533062,
+              0.91967462,
+              0.92263737
+            ],
+            "likelihood": [
+              0.91460908,
+              0.91922251,
+              0.92287265
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              0.00562746,
+              0.00731321,
+              0.0089436
+            ],
+            "likelihood": [
+              0.00494098,
+              0.0066212,
+              0.00926562
+            ]
+          }
+        },
+        {
+          "mode": "union",
+          "routes": null,
+          "budget": 1,
+          "calibration": {
+            "positive": 0.03708479020979021,
+            "negative": 0.09153086055600619,
+            "joint": 0.0666
+          },
+          "stoppingEntropyBits": 0.353105459819,
+          "meanPass": 0.0625,
+          "meanRejects": 0.9375,
+          "median": {
+            "passRate": 0.0635,
+            "rejects": 0.9365000000000001,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.6825147260728996,
+            "ratio": 0.6860153977885055,
+            "likelihood": 0.6991156974770066
+          },
+          "quartiles": {
+            "frequency": [
+              0.6701129,
+              0.68251473,
+              0.69073125
+            ],
+            "ratio": [
+              0.67487212,
+              0.6860154,
+              0.69519336
+            ],
+            "likelihood": [
+              0.68428997,
+              0.6991157,
+              0.70732576
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              0.00139049,
+              0.00432371,
+              0.00556841
+            ],
+            "likelihood": [
+              0.0095904,
+              0.01429056,
+              0.01592464
+            ]
+          }
+        },
+        {
+          "mode": "union",
+          "routes": null,
+          "budget": 8,
+          "calibration": {
+            "positive": 0.03708479020979021,
+            "negative": 0.09153086055600619,
+            "joint": 0.0666
+          },
+          "stoppingEntropyBits": 2.24715556792,
+          "meanPass": 0.3987,
+          "meanRejects": 6.0739,
+          "median": {
+            "passRate": 0.4005,
+            "rejects": 6.069,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.8558044347992972,
+            "ratio": 0.8630364497984853,
+            "likelihood": 0.8633243279153195
+          },
+          "quartiles": {
+            "frequency": [
+              0.85062724,
+              0.85580443,
+              0.86152324
+            ],
+            "ratio": [
+              0.85511888,
+              0.86303645,
+              0.8670732
+            ],
+            "likelihood": [
+              0.8545625,
+              0.86332433,
+              0.86610069
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              0.00541248,
+              0.00664703,
+              0.00801722
+            ],
+            "likelihood": [
+              0.00560993,
+              0.00746269,
+              0.00913183
+            ]
+          }
+        },
+        {
+          "mode": "union",
+          "routes": null,
+          "budget": 32,
+          "calibration": {
+            "positive": 0.03708479020979021,
+            "negative": 0.09153086055600619,
+            "joint": 0.0666
+          },
+          "stoppingEntropyBits": 4.717632473261,
+          "meanPass": 0.8763,
+          "meanRejects": 13.0325,
+          "median": {
+            "passRate": 0.8765000000000001,
+            "rejects": 12.904499999999999,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.9067570161064116,
+            "ratio": 0.9117081506414515,
+            "likelihood": 0.9113372307601458
+          },
+          "quartiles": {
+            "frequency": [
+              0.9033523,
+              0.90675702,
+              0.90848613
+            ],
+            "ratio": [
+              0.9066426,
+              0.91170815,
+              0.91210029
+            ],
+            "likelihood": [
+              0.90654849,
+              0.91133723,
+              0.91293901
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              0.00218031,
+              0.00314451,
+              0.00436984
+            ],
+            "likelihood": [
+              0.00145231,
+              0.00315374,
+              0.00454238
+            ]
+          }
+        },
+        {
+          "mode": "intersection",
+          "routes": null,
+          "budget": 1,
+          "calibration": {
+            "positive": 0.9828015734265734,
+            "negative": 0.9835004793156847,
+            "joint": 0.9832
+          },
+          "stoppingEntropyBits": 0.12307516904,
+          "meanPass": 0.9818,
+          "meanRejects": 0.0182,
+          "median": {
+            "passRate": 0.98,
+            "rejects": 0.02,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.5030190294816718,
+            "ratio": 0.5105629124407636,
+            "likelihood": 0.5097121956980675
+          },
+          "quartiles": {
+            "frequency": [
+              0.49684995,
+              0.50301903,
+              0.51351735
+            ],
+            "ratio": [
+              0.50159994,
+              0.51056291,
+              0.51882649
+            ],
+            "likelihood": [
+              0.50648741,
+              0.5097122,
+              0.51279028
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              -0.01325808,
+              -0.0011349,
+              0.01895751
+            ],
+            "likelihood": [
+              0.00449164,
+              0.01199677,
+              0.01970304
+            ]
+          }
+        },
+        {
+          "mode": "intersection",
+          "routes": null,
+          "budget": 8,
+          "calibration": {
+            "positive": 0.9828015734265734,
+            "negative": 0.9835004793156847,
+            "joint": 0.9832
+          },
+          "stoppingEntropyBits": 0.125178162165,
+          "meanPass": 1.0,
+          "meanRejects": 0.0184,
+          "median": {
+            "passRate": 1.0,
+            "rejects": 0.02,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.5035375791664821,
+            "ratio": 0.5105186234997121,
+            "likelihood": 0.5097620207567504
+          },
+          "quartiles": {
+            "frequency": [
+              0.49567721,
+              0.50353758,
+              0.51238522
+            ],
+            "ratio": [
+              0.50156488,
+              0.51051862,
+              0.51918542
+            ],
+            "likelihood": [
+              0.50488562,
+              0.50976202,
+              0.51693222
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              -0.01228741,
+              0.00213879,
+              0.01733728
+            ],
+            "likelihood": [
+              0.0023713,
+              0.01243227,
+              0.01803667
+            ]
+          }
+        },
+        {
+          "mode": "intersection",
+          "routes": null,
+          "budget": 32,
+          "calibration": {
+            "positive": 0.9828015734265734,
+            "negative": 0.9835004793156847,
+            "joint": 0.9832
+          },
+          "stoppingEntropyBits": 0.125178162165,
+          "meanPass": 1.0,
+          "meanRejects": 0.0184,
+          "median": {
+            "passRate": 1.0,
+            "rejects": 0.02,
+            "baseline": 0.5021258691704682,
+            "frequency": 0.5035375791664821,
+            "ratio": 0.5105186234997121,
+            "likelihood": 0.5097620207567504
+          },
+          "quartiles": {
+            "frequency": [
+              0.49567721,
+              0.50353758,
+              0.51238522
+            ],
+            "ratio": [
+              0.50156488,
+              0.51051862,
+              0.51918542
+            ],
+            "likelihood": [
+              0.50488562,
+              0.50976202,
+              0.51693222
+            ]
+          },
+          "pairedGainQuartiles": {
+            "ratio": [
+              -0.01228741,
+              0.00213879,
+              0.01733728
+            ],
+            "likelihood": [
+              0.0023713,
+              0.01243227,
+              0.01803667
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

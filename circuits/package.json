@@ -1,0 +1,16 @@
+{
+  "name": "scion-selection-proof-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "demo:attachment": "node demo.cjs",
+    "demo:joint": "node joint-demo.cjs",
+    "demo:providers": "node providers-demo.cjs",
+    "test:providers": "node --test provider-input.test.cjs"
+  },
+  "dependencies": {
+    "circomlib": "2.0.5",
+    "circomlibjs": "0.1.7",
+    "snarkjs": "0.7.5"
+  }
+}

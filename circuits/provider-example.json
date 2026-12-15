@@ -1,0 +1,18 @@
+{
+  "scope": "synthetic-gateway-roster-v1",
+  "epoch": "17",
+  "context": "0000000000000000000000000000000000000000000000000000000000000000",
+  "providers": ["home-a", "home-b", "home-c", "home-d", "carrier-x"],
+  "rows": [
+    {"node": "n01", "upper": ["home-a", "carrier-x"]},
+    {"node": "n02", "upper": null},
+    {"node": "n03", "upper": ["home-a", "carrier-x"]},
+    {"node": "n04", "upper": ["home-b"]},
+    {"node": "n05", "upper": null},
+    {"node": "n06", "upper": ["home-c"]},
+    {"node": "n07", "upper": ["home-a", "carrier-x"]},
+    {"node": "n08", "upper": null},
+    {"node": "n09", "upper": ["home-b", "carrier-x"]},
+    {"node": "n10", "upper": ["home-d"]}
+  ]
+}

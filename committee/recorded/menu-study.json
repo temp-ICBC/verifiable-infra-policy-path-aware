@@ -1,0 +1,1579 @@
+{
+  "exact": [
+    {
+      "byEight": 0.06632665578509211,
+      "count": 147862742500,
+      "keysPerDistinguishedPath": 10,
+      "limit": 3,
+      "policy": "both",
+      "probability": 0.008541889032780418
+    },
+    {
+      "byEight": 0.11413907827731606,
+      "count": 260264642500,
+      "keysPerDistinguishedPath": 10,
+      "limit": 3,
+      "policy": "cap",
+      "probability": 0.015035239153576949
+    },
+    {
+      "byEight": 0.5580205723520577,
+      "count": 1679549676250,
+      "keysPerDistinguishedPath": 10,
+      "limit": 4,
+      "policy": "both",
+      "probability": 0.09702597636838622
+    },
+    {
+      "byEight": 0.9705905126470113,
+      "count": 6170807769250,
+      "keysPerDistinguishedPath": 10,
+      "limit": 4,
+      "policy": "cap",
+      "probability": 0.3564816553267485
+    },
+    {
+      "byEight": 0.5862862324198688,
+      "count": 1808145403724,
+      "keysPerDistinguishedPath": 22,
+      "limit": 3,
+      "policy": "both",
+      "probability": 0.10445482839426137
+    },
+    {
+      "byEight": 0.5871409977643347,
+      "count": 1812152614316,
+      "keysPerDistinguishedPath": 22,
+      "limit": 3,
+      "policy": "cap",
+      "probability": 0.1046863211126373
+    },
+    {
+      "byEight": 0.9965624353767456,
+      "count": 8792337797782,
+      "keysPerDistinguishedPath": 22,
+      "limit": 4,
+      "policy": "both",
+      "probability": 0.5079249345545908
+    },
+    {
+      "byEight": 0.999250581439928,
+      "count": 10269130418107,
+      "keysPerDistinguishedPath": 22,
+      "limit": 4,
+      "policy": "cap",
+      "probability": 0.5932378299734294
+    }
+  ],
+  "fixtures": {
+    "ethereum": {
+      "balanced": {
+        "count3": [
+          {
+            "byEight": 51,
+            "firstBoth": 10,
+            "firstCap": 14,
+            "firstDisjoint": 152,
+            "trajectory": []
+          }
+        ],
+        "vote40": [
+          {
+            "byEight": 277,
+            "firstBoth": 35,
+            "firstCap": 113,
+            "firstDisjoint": 158,
+            "trajectory": [
+              {
+                "auc": 0.6666666666666666,
+                "certificates": 9,
+                "firstDrawAuc": 0.45708333333333334,
+                "rounds": 25
+              },
+              {
+                "auc": 0.75375,
+                "certificates": 16,
+                "firstDrawAuc": 0.51625,
+                "rounds": 50
+              },
+              {
+                "auc": 0.8295833333333333,
+                "certificates": 28,
+                "firstDrawAuc": 0.46458333333333335,
+                "rounds": 100
+              },
+              {
+                "auc": 0.9010416666666666,
+                "certificates": 70,
+                "firstDrawAuc": 0.46041666666666664,
+                "rounds": 250
+              },
+              {
+                "auc": 0.964375,
+                "certificates": 137,
+                "firstDrawAuc": 0.510625,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9945833333333334,
+                "certificates": 277,
+                "firstDrawAuc": 0.49583333333333335,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 296,
+            "firstBoth": 30,
+            "firstCap": 84,
+            "firstDisjoint": 150,
+            "trajectory": [
+              {
+                "auc": 0.559375,
+                "certificates": 8,
+                "firstDrawAuc": 0.45229166666666665,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6427083333333333,
+                "certificates": 18,
+                "firstDrawAuc": 0.42291666666666666,
+                "rounds": 50
+              },
+              {
+                "auc": 0.6941666666666667,
+                "certificates": 34,
+                "firstDrawAuc": 0.43583333333333335,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8204166666666667,
+                "certificates": 82,
+                "firstDrawAuc": 0.6075,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9216666666666666,
+                "certificates": 160,
+                "firstDrawAuc": 0.4972916666666667,
+                "rounds": 500
+              },
+              {
+                "auc": 0.983125,
+                "certificates": 296,
+                "firstDrawAuc": 0.4691666666666667,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 273,
+            "firstBoth": 38,
+            "firstCap": 106,
+            "firstDisjoint": 175,
+            "trajectory": [
+              {
+                "auc": 0.6229166666666667,
+                "certificates": 7,
+                "firstDrawAuc": 0.6133333333333333,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6545833333333333,
+                "certificates": 12,
+                "firstDrawAuc": 0.521875,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7722916666666667,
+                "certificates": 33,
+                "firstDrawAuc": 0.488125,
+                "rounds": 100
+              },
+              {
+                "auc": 0.905625,
+                "certificates": 84,
+                "firstDrawAuc": 0.45979166666666665,
+                "rounds": 250
+              },
+              {
+                "auc": 0.95875,
+                "certificates": 144,
+                "firstDrawAuc": 0.5097916666666666,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9960416666666667,
+                "certificates": 273,
+                "firstDrawAuc": 0.468125,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 274,
+            "firstBoth": 44,
+            "firstCap": 125,
+            "firstDisjoint": 163,
+            "trajectory": [
+              {
+                "auc": 0.56,
+                "certificates": 9,
+                "firstDrawAuc": 0.46145833333333336,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6039583333333334,
+                "certificates": 12,
+                "firstDrawAuc": 0.5364583333333334,
+                "rounds": 50
+              },
+              {
+                "auc": 0.6972916666666666,
+                "certificates": 21,
+                "firstDrawAuc": 0.465,
+                "rounds": 100
+              },
+              {
+                "auc": 0.82625,
+                "certificates": 54,
+                "firstDrawAuc": 0.495,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9585416666666666,
+                "certificates": 136,
+                "firstDrawAuc": 0.5683333333333334,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9791666666666666,
+                "certificates": 274,
+                "firstDrawAuc": 0.465625,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 283,
+            "firstBoth": 43,
+            "firstCap": 111,
+            "firstDisjoint": 181,
+            "trajectory": [
+              {
+                "auc": 0.6025,
+                "certificates": 2,
+                "firstDrawAuc": 0.45625,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6704166666666667,
+                "certificates": 8,
+                "firstDrawAuc": 0.40020833333333333,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7789583333333333,
+                "certificates": 26,
+                "firstDrawAuc": 0.44875,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8702083333333334,
+                "certificates": 76,
+                "firstDrawAuc": 0.44854166666666667,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9302083333333333,
+                "certificates": 145,
+                "firstDrawAuc": 0.486875,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9802083333333333,
+                "certificates": 283,
+                "firstDrawAuc": 0.510625,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 290,
+            "firstBoth": 41,
+            "firstCap": 105,
+            "firstDisjoint": 166,
+            "trajectory": [
+              {
+                "auc": 0.6683333333333333,
+                "certificates": 10,
+                "firstDrawAuc": 0.503125,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7010416666666667,
+                "certificates": 16,
+                "firstDrawAuc": 0.5008333333333334,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7825,
+                "certificates": 29,
+                "firstDrawAuc": 0.5127083333333333,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8647916666666666,
+                "certificates": 80,
+                "firstDrawAuc": 0.5191666666666667,
+                "rounds": 250
+              },
+              {
+                "auc": 0.940625,
+                "certificates": 158,
+                "firstDrawAuc": 0.5127083333333333,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9839583333333334,
+                "certificates": 290,
+                "firstDrawAuc": 0.4847916666666667,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 311,
+            "firstBoth": 45,
+            "firstCap": 114,
+            "firstDisjoint": 173,
+            "trajectory": [
+              {
+                "auc": 0.666875,
+                "certificates": 5,
+                "firstDrawAuc": 0.5958333333333333,
+                "rounds": 25
+              },
+              {
+                "auc": 0.72875,
+                "certificates": 12,
+                "firstDrawAuc": 0.615625,
+                "rounds": 50
+              },
+              {
+                "auc": 0.865,
+                "certificates": 30,
+                "firstDrawAuc": 0.595625,
+                "rounds": 100
+              },
+              {
+                "auc": 0.9585416666666666,
+                "certificates": 73,
+                "firstDrawAuc": 0.520625,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9735416666666666,
+                "certificates": 152,
+                "firstDrawAuc": 0.47520833333333334,
+                "rounds": 500
+              },
+              {
+                "auc": 0.99375,
+                "certificates": 311,
+                "firstDrawAuc": 0.5252083333333334,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 289,
+            "firstBoth": 41,
+            "firstCap": 102,
+            "firstDisjoint": 167,
+            "trajectory": [
+              {
+                "auc": 0.7489583333333333,
+                "certificates": 11,
+                "firstDrawAuc": 0.6410416666666666,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7764583333333334,
+                "certificates": 16,
+                "firstDrawAuc": 0.6197916666666666,
+                "rounds": 50
+              },
+              {
+                "auc": 0.8035416666666667,
+                "certificates": 32,
+                "firstDrawAuc": 0.6,
+                "rounds": 100
+              },
+              {
+                "auc": 0.9029166666666667,
+                "certificates": 78,
+                "firstDrawAuc": 0.5847916666666667,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9695833333333334,
+                "certificates": 153,
+                "firstDrawAuc": 0.5733333333333334,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9877083333333333,
+                "certificates": 289,
+                "firstDrawAuc": 0.5577083333333334,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 294,
+            "firstBoth": 55,
+            "firstCap": 128,
+            "firstDisjoint": 172,
+            "trajectory": [
+              {
+                "auc": 0.6,
+                "certificates": 4,
+                "firstDrawAuc": 0.48104166666666665,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6183333333333333,
+                "certificates": 7,
+                "firstDrawAuc": 0.52125,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7627083333333333,
+                "certificates": 22,
+                "firstDrawAuc": 0.5066666666666667,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8897916666666666,
+                "certificates": 63,
+                "firstDrawAuc": 0.480625,
+                "rounds": 250
+              },
+              {
+                "auc": 0.95,
+                "certificates": 140,
+                "firstDrawAuc": 0.5685416666666666,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9785416666666666,
+                "certificates": 294,
+                "firstDrawAuc": 0.5804166666666667,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 263,
+            "firstBoth": 40,
+            "firstCap": 101,
+            "firstDisjoint": 176,
+            "trajectory": [
+              {
+                "auc": 0.7285416666666666,
+                "certificates": 10,
+                "firstDrawAuc": 0.5129166666666667,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7039583333333334,
+                "certificates": 13,
+                "firstDrawAuc": 0.5285416666666667,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7214583333333333,
+                "certificates": 20,
+                "firstDrawAuc": 0.5097916666666666,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8260416666666667,
+                "certificates": 54,
+                "firstDrawAuc": 0.484375,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9333333333333333,
+                "certificates": 136,
+                "firstDrawAuc": 0.5797916666666667,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9858333333333333,
+                "certificates": 263,
+                "firstDrawAuc": 0.63,
+                "rounds": 1000
+              }
+            ]
+          }
+        ]
+      },
+      "concentrated": {
+        "count3": [
+          {
+            "byEight": 591,
+            "firstBoth": 89,
+            "firstCap": 90,
+            "firstDisjoint": 735,
+            "trajectory": []
+          }
+        ],
+        "vote40": [
+          {
+            "byEight": 922,
+            "firstBoth": 259,
+            "firstCap": 284,
+            "firstDisjoint": 695,
+            "trajectory": []
+          }
+        ]
+      }
+    },
+    "solana": {
+      "balanced": {
+        "count3": [
+          {
+            "byEight": 59,
+            "firstBoth": 8,
+            "firstCap": 16,
+            "firstDisjoint": 156,
+            "trajectory": []
+          }
+        ],
+        "vote40": [
+          {
+            "byEight": 298,
+            "firstBoth": 38,
+            "firstCap": 104,
+            "firstDisjoint": 168,
+            "trajectory": [
+              {
+                "auc": 0.6766666666666666,
+                "certificates": 11,
+                "firstDrawAuc": 0.375625,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7383333333333333,
+                "certificates": 22,
+                "firstDrawAuc": 0.391875,
+                "rounds": 50
+              },
+              {
+                "auc": 0.8054166666666667,
+                "certificates": 34,
+                "firstDrawAuc": 0.446875,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8820833333333333,
+                "certificates": 74,
+                "firstDrawAuc": 0.41729166666666667,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9660416666666667,
+                "certificates": 154,
+                "firstDrawAuc": 0.464375,
+                "rounds": 500
+              },
+              {
+                "auc": 0.99375,
+                "certificates": 298,
+                "firstDrawAuc": 0.408125,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 273,
+            "firstBoth": 37,
+            "firstCap": 86,
+            "firstDisjoint": 164,
+            "trajectory": [
+              {
+                "auc": 0.63625,
+                "certificates": 8,
+                "firstDrawAuc": 0.5460416666666666,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6729166666666667,
+                "certificates": 16,
+                "firstDrawAuc": 0.5322916666666667,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7902083333333333,
+                "certificates": 29,
+                "firstDrawAuc": 0.49354166666666666,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8595833333333334,
+                "certificates": 66,
+                "firstDrawAuc": 0.43645833333333334,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9672916666666667,
+                "certificates": 136,
+                "firstDrawAuc": 0.44875,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9902083333333334,
+                "certificates": 273,
+                "firstDrawAuc": 0.5495833333333333,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 308,
+            "firstBoth": 48,
+            "firstCap": 131,
+            "firstDisjoint": 179,
+            "trajectory": [
+              {
+                "auc": 0.6385416666666667,
+                "certificates": 7,
+                "firstDrawAuc": 0.45395833333333335,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6879166666666666,
+                "certificates": 13,
+                "firstDrawAuc": 0.47729166666666667,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7666666666666667,
+                "certificates": 29,
+                "firstDrawAuc": 0.5379166666666667,
+                "rounds": 100
+              },
+              {
+                "auc": 0.9152083333333333,
+                "certificates": 75,
+                "firstDrawAuc": 0.49354166666666666,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9533333333333334,
+                "certificates": 143,
+                "firstDrawAuc": 0.5241666666666667,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9927083333333333,
+                "certificates": 308,
+                "firstDrawAuc": 0.52,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 303,
+            "firstBoth": 49,
+            "firstCap": 110,
+            "firstDisjoint": 165,
+            "trajectory": [
+              {
+                "auc": 0.6333333333333333,
+                "certificates": 6,
+                "firstDrawAuc": 0.5125,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6902083333333333,
+                "certificates": 11,
+                "firstDrawAuc": 0.4775,
+                "rounds": 50
+              },
+              {
+                "auc": 0.76625,
+                "certificates": 29,
+                "firstDrawAuc": 0.5722916666666666,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8725,
+                "certificates": 71,
+                "firstDrawAuc": 0.5197916666666667,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9583333333333334,
+                "certificates": 154,
+                "firstDrawAuc": 0.44625,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9864583333333333,
+                "certificates": 303,
+                "firstDrawAuc": 0.45645833333333335,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 292,
+            "firstBoth": 45,
+            "firstCap": 101,
+            "firstDisjoint": 159,
+            "trajectory": [
+              {
+                "auc": 0.6889583333333333,
+                "certificates": 12,
+                "firstDrawAuc": 0.4789583333333333,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7870833333333334,
+                "certificates": 23,
+                "firstDrawAuc": 0.4660416666666667,
+                "rounds": 50
+              },
+              {
+                "auc": 0.8404166666666667,
+                "certificates": 35,
+                "firstDrawAuc": 0.43854166666666666,
+                "rounds": 100
+              },
+              {
+                "auc": 0.93375,
+                "certificates": 81,
+                "firstDrawAuc": 0.46708333333333335,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9633333333333334,
+                "certificates": 158,
+                "firstDrawAuc": 0.43625,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9916666666666667,
+                "certificates": 292,
+                "firstDrawAuc": 0.4275,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 311,
+            "firstBoth": 34,
+            "firstCap": 101,
+            "firstDisjoint": 155,
+            "trajectory": [
+              {
+                "auc": 0.569375,
+                "certificates": 5,
+                "firstDrawAuc": 0.4945833333333333,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6266666666666667,
+                "certificates": 12,
+                "firstDrawAuc": 0.4295833333333333,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7583333333333333,
+                "certificates": 31,
+                "firstDrawAuc": 0.5275,
+                "rounds": 100
+              },
+              {
+                "auc": 0.91625,
+                "certificates": 78,
+                "firstDrawAuc": 0.5654166666666667,
+                "rounds": 250
+              },
+              {
+                "auc": 0.94625,
+                "certificates": 159,
+                "firstDrawAuc": 0.563125,
+                "rounds": 500
+              },
+              {
+                "auc": 0.98625,
+                "certificates": 311,
+                "firstDrawAuc": 0.529375,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 291,
+            "firstBoth": 28,
+            "firstCap": 100,
+            "firstDisjoint": 134,
+            "trajectory": [
+              {
+                "auc": 0.6020833333333333,
+                "certificates": 6,
+                "firstDrawAuc": 0.5339583333333333,
+                "rounds": 25
+              },
+              {
+                "auc": 0.72375,
+                "certificates": 12,
+                "firstDrawAuc": 0.47375,
+                "rounds": 50
+              },
+              {
+                "auc": 0.8241666666666667,
+                "certificates": 29,
+                "firstDrawAuc": 0.5279166666666667,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8720833333333333,
+                "certificates": 63,
+                "firstDrawAuc": 0.49104166666666665,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9527083333333334,
+                "certificates": 147,
+                "firstDrawAuc": 0.5066666666666667,
+                "rounds": 500
+              },
+              {
+                "auc": 0.984375,
+                "certificates": 291,
+                "firstDrawAuc": 0.5252083333333334,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 269,
+            "firstBoth": 34,
+            "firstCap": 100,
+            "firstDisjoint": 141,
+            "trajectory": [
+              {
+                "auc": 0.6635416666666667,
+                "certificates": 7,
+                "firstDrawAuc": 0.5877083333333334,
+                "rounds": 25
+              },
+              {
+                "auc": 0.698125,
+                "certificates": 12,
+                "firstDrawAuc": 0.5758333333333333,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7595833333333334,
+                "certificates": 23,
+                "firstDrawAuc": 0.49583333333333335,
+                "rounds": 100
+              },
+              {
+                "auc": 0.836875,
+                "certificates": 59,
+                "firstDrawAuc": 0.4504166666666667,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9291666666666667,
+                "certificates": 122,
+                "firstDrawAuc": 0.42083333333333334,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9914583333333333,
+                "certificates": 269,
+                "firstDrawAuc": 0.4,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 293,
+            "firstBoth": 36,
+            "firstCap": 96,
+            "firstDisjoint": 160,
+            "trajectory": [
+              {
+                "auc": 0.6554166666666666,
+                "certificates": 6,
+                "firstDrawAuc": 0.5754166666666667,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7208333333333333,
+                "certificates": 14,
+                "firstDrawAuc": 0.55875,
+                "rounds": 50
+              },
+              {
+                "auc": 0.775,
+                "certificates": 31,
+                "firstDrawAuc": 0.6052083333333333,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8966666666666666,
+                "certificates": 79,
+                "firstDrawAuc": 0.5508333333333333,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9627083333333334,
+                "certificates": 162,
+                "firstDrawAuc": 0.6175,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9983333333333333,
+                "certificates": 293,
+                "firstDrawAuc": 0.560625,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 277,
+            "firstBoth": 43,
+            "firstCap": 112,
+            "firstDisjoint": 164,
+            "trajectory": [
+              {
+                "auc": 0.6733333333333333,
+                "certificates": 8,
+                "firstDrawAuc": 0.5310416666666666,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7239583333333334,
+                "certificates": 15,
+                "firstDrawAuc": 0.505,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7764583333333334,
+                "certificates": 29,
+                "firstDrawAuc": 0.47041666666666665,
+                "rounds": 100
+              },
+              {
+                "auc": 0.88875,
+                "certificates": 66,
+                "firstDrawAuc": 0.39166666666666666,
+                "rounds": 250
+              },
+              {
+                "auc": 0.94375,
+                "certificates": 128,
+                "firstDrawAuc": 0.431875,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9895833333333334,
+                "certificates": 277,
+                "firstDrawAuc": 0.435,
+                "rounds": 1000
+              }
+            ]
+          }
+        ]
+      },
+      "concentrated": {
+        "count3": [
+          {
+            "byEight": 600,
+            "firstBoth": 122,
+            "firstCap": 122,
+            "firstDisjoint": 741,
+            "trajectory": []
+          }
+        ],
+        "vote40": [
+          {
+            "byEight": 903,
+            "firstBoth": 266,
+            "firstCap": 294,
+            "firstDisjoint": 706,
+            "trajectory": []
+          }
+        ]
+      }
+    },
+    "sui": {
+      "balanced": {
+        "count3": [
+          {
+            "byEight": 63,
+            "firstBoth": 7,
+            "firstCap": 13,
+            "firstDisjoint": 150,
+            "trajectory": []
+          }
+        ],
+        "vote40": [
+          {
+            "byEight": 275,
+            "firstBoth": 39,
+            "firstCap": 108,
+            "firstDisjoint": 138,
+            "trajectory": [
+              {
+                "auc": 0.5910416666666667,
+                "certificates": 4,
+                "firstDrawAuc": 0.5047916666666666,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7377083333333333,
+                "certificates": 13,
+                "firstDrawAuc": 0.5310416666666666,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7425,
+                "certificates": 25,
+                "firstDrawAuc": 0.5729166666666666,
+                "rounds": 100
+              },
+              {
+                "auc": 0.856875,
+                "certificates": 76,
+                "firstDrawAuc": 0.48875,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9510416666666667,
+                "certificates": 130,
+                "firstDrawAuc": 0.468125,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9802083333333333,
+                "certificates": 275,
+                "firstDrawAuc": 0.45229166666666665,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 282,
+            "firstBoth": 45,
+            "firstCap": 129,
+            "firstDisjoint": 179,
+            "trajectory": [
+              {
+                "auc": 0.656875,
+                "certificates": 6,
+                "firstDrawAuc": 0.53375,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7120833333333333,
+                "certificates": 18,
+                "firstDrawAuc": 0.48020833333333335,
+                "rounds": 50
+              },
+              {
+                "auc": 0.8033333333333333,
+                "certificates": 38,
+                "firstDrawAuc": 0.44354166666666667,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8841666666666667,
+                "certificates": 82,
+                "firstDrawAuc": 0.47625,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9647916666666667,
+                "certificates": 147,
+                "firstDrawAuc": 0.5075,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9860416666666667,
+                "certificates": 282,
+                "firstDrawAuc": 0.568125,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 316,
+            "firstBoth": 45,
+            "firstCap": 115,
+            "firstDisjoint": 165,
+            "trajectory": [
+              {
+                "auc": 0.59875,
+                "certificates": 2,
+                "firstDrawAuc": 0.40020833333333333,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7675,
+                "certificates": 14,
+                "firstDrawAuc": 0.43291666666666667,
+                "rounds": 50
+              },
+              {
+                "auc": 0.8377083333333334,
+                "certificates": 30,
+                "firstDrawAuc": 0.4010416666666667,
+                "rounds": 100
+              },
+              {
+                "auc": 0.9410416666666667,
+                "certificates": 79,
+                "firstDrawAuc": 0.344375,
+                "rounds": 250
+              },
+              {
+                "auc": 0.97375,
+                "certificates": 170,
+                "firstDrawAuc": 0.401875,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9795833333333334,
+                "certificates": 316,
+                "firstDrawAuc": 0.43291666666666667,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 296,
+            "firstBoth": 36,
+            "firstCap": 123,
+            "firstDisjoint": 130,
+            "trajectory": [
+              {
+                "auc": 0.6433333333333333,
+                "certificates": 9,
+                "firstDrawAuc": 0.5314583333333334,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7141666666666666,
+                "certificates": 17,
+                "firstDrawAuc": 0.46375,
+                "rounds": 50
+              },
+              {
+                "auc": 0.780625,
+                "certificates": 36,
+                "firstDrawAuc": 0.47229166666666667,
+                "rounds": 100
+              },
+              {
+                "auc": 0.863125,
+                "certificates": 77,
+                "firstDrawAuc": 0.48791666666666667,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9297916666666667,
+                "certificates": 147,
+                "firstDrawAuc": 0.4110416666666667,
+                "rounds": 500
+              },
+              {
+                "auc": 0.986875,
+                "certificates": 296,
+                "firstDrawAuc": 0.42520833333333335,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 290,
+            "firstBoth": 40,
+            "firstCap": 110,
+            "firstDisjoint": 165,
+            "trajectory": [
+              {
+                "auc": 0.7022916666666666,
+                "certificates": 13,
+                "firstDrawAuc": 0.5775,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7385416666666667,
+                "certificates": 20,
+                "firstDrawAuc": 0.5735416666666666,
+                "rounds": 50
+              },
+              {
+                "auc": 0.84125,
+                "certificates": 39,
+                "firstDrawAuc": 0.5602083333333333,
+                "rounds": 100
+              },
+              {
+                "auc": 0.9025,
+                "certificates": 81,
+                "firstDrawAuc": 0.5772916666666666,
+                "rounds": 250
+              },
+              {
+                "auc": 0.951875,
+                "certificates": 152,
+                "firstDrawAuc": 0.54625,
+                "rounds": 500
+              },
+              {
+                "auc": 0.98125,
+                "certificates": 290,
+                "firstDrawAuc": 0.5102083333333334,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 291,
+            "firstBoth": 44,
+            "firstCap": 129,
+            "firstDisjoint": 159,
+            "trajectory": [
+              {
+                "auc": 0.685625,
+                "certificates": 12,
+                "firstDrawAuc": 0.43104166666666666,
+                "rounds": 25
+              },
+              {
+                "auc": 0.7291666666666666,
+                "certificates": 19,
+                "firstDrawAuc": 0.5039583333333333,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7933333333333333,
+                "certificates": 28,
+                "firstDrawAuc": 0.4725,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8579166666666667,
+                "certificates": 70,
+                "firstDrawAuc": 0.48354166666666665,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9358333333333333,
+                "certificates": 139,
+                "firstDrawAuc": 0.41854166666666665,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9727083333333333,
+                "certificates": 291,
+                "firstDrawAuc": 0.50625,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 308,
+            "firstBoth": 38,
+            "firstCap": 132,
+            "firstDisjoint": 164,
+            "trajectory": [
+              {
+                "auc": 0.61,
+                "certificates": 8,
+                "firstDrawAuc": 0.476875,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6604166666666667,
+                "certificates": 14,
+                "firstDrawAuc": 0.514375,
+                "rounds": 50
+              },
+              {
+                "auc": 0.86125,
+                "certificates": 30,
+                "firstDrawAuc": 0.5697916666666667,
+                "rounds": 100
+              },
+              {
+                "auc": 0.894375,
+                "certificates": 67,
+                "firstDrawAuc": 0.5227083333333333,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9597916666666667,
+                "certificates": 151,
+                "firstDrawAuc": 0.5572916666666666,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9864583333333333,
+                "certificates": 308,
+                "firstDrawAuc": 0.5875,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 279,
+            "firstBoth": 29,
+            "firstCap": 98,
+            "firstDisjoint": 144,
+            "trajectory": [
+              {
+                "auc": 0.714375,
+                "certificates": 9,
+                "firstDrawAuc": 0.47791666666666666,
+                "rounds": 25
+              },
+              {
+                "auc": 0.8014583333333334,
+                "certificates": 15,
+                "firstDrawAuc": 0.555,
+                "rounds": 50
+              },
+              {
+                "auc": 0.8666666666666667,
+                "certificates": 29,
+                "firstDrawAuc": 0.455625,
+                "rounds": 100
+              },
+              {
+                "auc": 0.890625,
+                "certificates": 69,
+                "firstDrawAuc": 0.5133333333333333,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9489583333333333,
+                "certificates": 139,
+                "firstDrawAuc": 0.5664583333333333,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9789583333333334,
+                "certificates": 279,
+                "firstDrawAuc": 0.5102083333333334,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 298,
+            "firstBoth": 43,
+            "firstCap": 124,
+            "firstDisjoint": 148,
+            "trajectory": [
+              {
+                "auc": 0.6341666666666667,
+                "certificates": 8,
+                "firstDrawAuc": 0.5335416666666667,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6572916666666667,
+                "certificates": 15,
+                "firstDrawAuc": 0.5502083333333333,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7670833333333333,
+                "certificates": 31,
+                "firstDrawAuc": 0.57375,
+                "rounds": 100
+              },
+              {
+                "auc": 0.8814583333333333,
+                "certificates": 69,
+                "firstDrawAuc": 0.52125,
+                "rounds": 250
+              },
+              {
+                "auc": 0.9660416666666667,
+                "certificates": 150,
+                "firstDrawAuc": 0.5347916666666667,
+                "rounds": 500
+              },
+              {
+                "auc": 0.9827083333333333,
+                "certificates": 298,
+                "firstDrawAuc": 0.5408333333333334,
+                "rounds": 1000
+              }
+            ]
+          },
+          {
+            "byEight": 286,
+            "firstBoth": 55,
+            "firstCap": 147,
+            "firstDisjoint": 171,
+            "trajectory": [
+              {
+                "auc": 0.6972916666666666,
+                "certificates": 9,
+                "firstDrawAuc": 0.45666666666666667,
+                "rounds": 25
+              },
+              {
+                "auc": 0.6920833333333334,
+                "certificates": 12,
+                "firstDrawAuc": 0.446875,
+                "rounds": 50
+              },
+              {
+                "auc": 0.7827083333333333,
+                "certificates": 26,
+                "firstDrawAuc": 0.3935416666666667,
+                "rounds": 100
+              },
+              {
+                "auc": 0.83375,
+                "certificates": 62,
+                "firstDrawAuc": 0.4483333333333333,
+                "rounds": 250
+              },
+              {
+                "auc": 0.91625,
+                "certificates": 134,
+                "firstDrawAuc": 0.43645833333333334,
+                "rounds": 500
+              },
+              {
+                "auc": 0.978125,
+                "certificates": 286,
+                "firstDrawAuc": 0.5170833333333333,
+                "rounds": 1000
+              }
+            ]
+          }
+        ]
+      },
+      "concentrated": {
+        "count3": [
+          {
+            "byEight": 580,
+            "firstBoth": 114,
+            "firstCap": 115,
+            "firstDisjoint": 734,
+            "trajectory": []
+          }
+        ],
+        "vote40": [
+          {
+            "byEight": 944,
+            "firstBoth": 315,
+            "firstCap": 334,
+            "firstDisjoint": 720,
+            "trajectory": []
+          }
+        ]
+      }
+    }
+  },
+  "reference": {
+    "menus": {
+      "1": 26,
+      "3": 74,
+      "4": 68,
+      "5": 22,
+      "6": 10,
+      "7": 8,
+      "8": 16,
+      "9": 2,
+      "11": 6,
+      "12": 4,
+      "15": 2,
+      "23": 2
+    },
+    "orderedPairs": 240,
+    "rows": [
+      {
+        "both": 78,
+        "cap": 80,
+        "disjoint": 2994,
+        "meanSize": 3.775,
+        "mode": "union",
+        "routes": 1
+      },
+      {
+        "both": 78,
+        "cap": 80,
+        "disjoint": 2994,
+        "meanSize": 3.775,
+        "mode": "intersection",
+        "routes": 1
+      },
+      {
+        "both": 1,
+        "cap": 1,
+        "disjoint": 257,
+        "meanSize": 5.116666666666666,
+        "mode": "union",
+        "routes": 2
+      },
+      {
+        "both": 295,
+        "cap": 297,
+        "disjoint": 4841,
+        "meanSize": 3.408333333333333,
+        "mode": "intersection",
+        "routes": 2
+      },
+      {
+        "both": 0,
+        "cap": 0,
+        "disjoint": 53,
+        "meanSize": 6.504166666666666,
+        "mode": "union",
+        "routes": 4
+      },
+      {
+        "both": 483,
+        "cap": 487,
+        "disjoint": 5644,
+        "meanSize": 3.2041666666666666,
+        "mode": "intersection",
+        "routes": 4
+      },
+      {
+        "both": 0,
+        "cap": 0,
+        "disjoint": 21,
+        "meanSize": 6.808333333333334,
+        "mode": "union",
+        "routes": null
+      },
+      {
+        "both": 580,
+        "cap": 584,
+        "disjoint": 6066,
+        "meanSize": 3.1666666666666665,
+        "mode": "intersection",
+        "routes": null
+      }
+    ],
+    "trials": 10000
+  }
+}

@@ -1,0 +1,527 @@
+{
+  "allCommittees": 17310309456440,
+  "blocking": {
+    "budget95": 83,
+    "byEight": 0.25255473891083724,
+    "feasible": 618544680000,
+    "rows": [
+      {
+        "blockConditional": 0.026597662273968634,
+        "countsBySeats": [
+          117320370000,
+          232167330000,
+          181336792500,
+          71268345000,
+          14837782500,
+          1550340000,
+          63720000,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.4164394720847004,
+        "ownership": [
+          10,
+          10,
+          0,
+          0
+        ]
+      },
+      {
+        "blockConditional": 0.10906828155405039,
+        "countsBySeats": [
+          58527809536,
+          165656952832,
+          197215928320,
+          129680384000,
+          51944757248,
+          13170526208,
+          2123501568,
+          212190720,
+          12275200,
+          351232,
+          3136
+        ],
+        "mean": 2.0,
+        "ownership": [
+          8,
+          8,
+          2,
+          2
+        ]
+      },
+      {
+        "blockConditional": 0.29516301979187665,
+        "countsBySeats": [
+          10206332500,
+          68618672500,
+          164917125625,
+          192231033750,
+          123512863125,
+          46749757500,
+          10709410000,
+          1476895000,
+          117630000,
+          4880000,
+          80000
+        ],
+        "mean": 2.8753407918729494,
+        "ownership": [
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "blockConditional": 1.0,
+        "countsBySeats": [
+          0,
+          0,
+          0,
+          0,
+          431943720000,
+          166458240000,
+          20142720000,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 4.334242111661198,
+        "ownership": [
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    ],
+    "signerExample": {
+      "committee": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "voters": [
+        3,
+        3,
+        1,
+        0
+      ]
+    },
+    "single": 0.035732733811404,
+    "sizes": [
+      40,
+      40,
+      10,
+      10
+    ],
+    "unfiltered": {
+      "blockConditional": 0.1095718509592766,
+      "countsBySeats": [
+        1646492110120,
+        4638005944000,
+        5507632058500,
+        3621456696000,
+        1455923469000,
+        372716408064,
+        61302040800,
+        6369043200,
+        398065200,
+        13436800,
+        184756
+      ],
+      "mean": 2.0,
+      "ownership": null
+    }
+  },
+  "discretion": {
+    "budget95": 12,
+    "favoredAndFeasible": 407330000000,
+    "feasible": 4073300000000,
+    "rows": [
+      {
+        "appointment": 0.2353106401852683,
+        "budget": 1,
+        "choiceConditional": 0.1,
+        "firstConditional": 0.1
+      },
+      {
+        "appointment": 0.6580676515022523,
+        "budget": 4,
+        "choiceConditional": 0.13806149118755595,
+        "firstConditional": 0.1
+      },
+      {
+        "appointment": 0.8830822690508148,
+        "budget": 8,
+        "choiceConditional": 0.19641792776436715,
+        "firstConditional": 0.1
+      },
+      {
+        "appointment": 0.986330244189694,
+        "budget": 16,
+        "choiceConditional": 0.32121124911415966,
+        "firstConditional": 0.1
+      }
+    ],
+    "single": 0.2353106401852683,
+    "sizes": [
+      25,
+      25,
+      25,
+      25
+    ]
+  },
+  "gatewayControls": {
+    "balancedDestinations": [
+      {
+        "gateways": 1,
+        "intersection": {
+          "joint": false,
+          "peak": 10,
+          "quartets": 0
+        },
+        "union": {
+          "joint": false,
+          "peak": 10,
+          "quartets": 0
+        }
+      },
+      {
+        "gateways": 2,
+        "intersection": {
+          "joint": false,
+          "peak": 5,
+          "quartets": 0
+        },
+        "union": {
+          "joint": false,
+          "peak": 5,
+          "quartets": 0
+        }
+      },
+      {
+        "gateways": 3,
+        "intersection": {
+          "joint": false,
+          "peak": 4,
+          "quartets": 0
+        },
+        "union": {
+          "joint": false,
+          "peak": 4,
+          "quartets": 0
+        }
+      },
+      {
+        "gateways": 4,
+        "intersection": {
+          "joint": true,
+          "peak": 3,
+          "quartets": 36
+        },
+        "union": {
+          "joint": true,
+          "peak": 3,
+          "quartets": 36
+        }
+      },
+      {
+        "gateways": 5,
+        "intersection": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 80
+        },
+        "union": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 80
+        }
+      },
+      {
+        "gateways": 6,
+        "intersection": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 104
+        },
+        "union": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 104
+        }
+      },
+      {
+        "gateways": 7,
+        "intersection": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 129
+        },
+        "union": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 129
+        }
+      },
+      {
+        "gateways": 8,
+        "intersection": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 155
+        },
+        "union": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 155
+        }
+      },
+      {
+        "gateways": 9,
+        "intersection": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 182
+        },
+        "union": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 182
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "union": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        }
+      }
+    ],
+    "primaryConflictCliques433": {
+      "gateways": 10,
+      "intersection": {
+        "joint": true,
+        "peak": 1,
+        "quartets": 210
+      },
+      "union": {
+        "joint": false,
+        "peak": 3,
+        "quartets": 0
+      }
+    },
+    "primaryTransitOverlap": [
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 1,
+        "union": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 2,
+        "union": {
+          "joint": true,
+          "peak": 2,
+          "quartets": 182
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 3,
+        "union": {
+          "joint": true,
+          "peak": 3,
+          "quartets": 140
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 4,
+        "union": {
+          "joint": false,
+          "peak": 4,
+          "quartets": 95
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 5,
+        "union": {
+          "joint": false,
+          "peak": 5,
+          "quartets": 55
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 6,
+        "union": {
+          "joint": false,
+          "peak": 6,
+          "quartets": 25
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 7,
+        "union": {
+          "joint": false,
+          "peak": 7,
+          "quartets": 7
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 8,
+        "union": {
+          "joint": false,
+          "peak": 8,
+          "quartets": 0
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 9,
+        "union": {
+          "joint": false,
+          "peak": 9,
+          "quartets": 0
+        }
+      },
+      {
+        "gateways": 10,
+        "intersection": {
+          "joint": true,
+          "peak": 1,
+          "quartets": 210
+        },
+        "sharedPrimaryMembers": 10,
+        "union": {
+          "joint": false,
+          "peak": 10,
+          "quartets": 0
+        }
+      }
+    ],
+    "skewedDestinations": {
+      "gateways": 4,
+      "intersection": {
+        "joint": false,
+        "peak": 7,
+        "quartets": 7
+      },
+      "union": {
+        "joint": false,
+        "peak": 7,
+        "quartets": 7
+      }
+    }
+  },
+  "laboratoryBudgets": {
+    "balanced": {
+      "budget95": 350,
+      "byBudget": 0.9503373938225359,
+      "byEight": 0.0663266557850921,
+      "byPrevious": 0.9499095265567845,
+      "feasible": 147862742500,
+      "projectedConstraints": 2020899,
+      "projectedInputs": 10502,
+      "single": 0.008541889032780418,
+      "sizes": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    "concentrated": {
+      "budget95": 28,
+      "byBudget": 0.9544540350490485,
+      "byEight": 0.5862862324198689,
+      "byPrevious": 0.9491416330576756,
+      "feasible": 1808145403724,
+      "projectedConstraints": 161671,
+      "projectedInputs": 842,
+      "single": 0.10445482839426137,
+      "sizes": [
+        22,
+        22,
+        22,
+        22,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  }
+}

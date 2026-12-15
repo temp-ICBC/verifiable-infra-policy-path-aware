@@ -1,0 +1,156 @@
+{
+  "profile": "native-as-sequence/v1",
+  "auditEpoch": 1796051909,
+  "hardware": "13th Gen Intel(R) Core(TM) i7-13700H",
+  "architecture": "x86_64",
+  "python": "3.12.3",
+  "node": "v22.10.0",
+  "runs": 10,
+  "members": 10,
+  "distinctDirectedPaths": 10,
+  "merkleOpenings": 0,
+  "namespaceSize": 13,
+  "certifiedFourPairwiseDisjoint": true,
+  "maximumPairwiseEndpointInclusiveAsDisjointMembers": 4,
+  "maximumPairwiseTransitAsDisjointMembers": 9,
+  "shortestValiditySecondsAtAudit": 300,
+  "stageSamplesMs": {
+    "nativeProcessMs": [
+      16.359913,
+      16.149366,
+      16.623598,
+      17.058443,
+      17.184886,
+      17.110662,
+      16.333057,
+      24.086256,
+      21.236174,
+      16.345905
+    ],
+    "asProjectionJoinMs": [
+      2.888695,
+      2.9374,
+      2.042494,
+      2.02731,
+      3.356694,
+      4.626605,
+      2.058419,
+      2.137866,
+      1.842859,
+      1.968709
+    ],
+    "plaintextPolicyMs": [
+      0.014517,
+      0.019663,
+      0.011858,
+      0.012308,
+      0.013931,
+      0.024365,
+      0.011307,
+      0.020205,
+      0.011453,
+      0.010771
+    ],
+    "verdictSignatureMs": [
+      0.055246,
+      0.075194,
+      0.055044,
+      0.090667,
+      0.066542,
+      0.081537,
+      0.059471,
+      0.079243,
+      0.05516,
+      0.05515
+    ],
+    "verdictVerificationMs": [
+      0.119066,
+      0.171994,
+      0.115336,
+      0.146822,
+      0.160532,
+      0.197394,
+      0.127448,
+      0.161613,
+      0.12167,
+      0.122328
+    ]
+  },
+  "stageMediansMs": {
+    "nativeProcessMs": 16.8410205,
+    "asProjectionJoinMs": 2.0981425,
+    "plaintextPolicyMs": 0.0131195,
+    "verdictSignatureMs": 0.06300650000000001,
+    "verdictVerificationMs": 0.137135
+  },
+  "routeSelectionControl": {
+    "baselinePassingSubsets": 1,
+    "sharedBridgePassingSubsets": 0
+  },
+  "alternativeCertificateRejected": true,
+  "alternativeWitnessUnavailable": true,
+  "authorizationProcessMs": 591.066101,
+  "setupProcessMs": 15178.563431,
+  "groth16": {
+    "circuit": "providers",
+    "compileMs": 1716.166612,
+    "setupMs": null,
+    "keyLoadMs": 10.613854000000174,
+    "samples": [
+      {
+        "witnessMs": 58.91706599999998,
+        "proveMs": 563.6785789999999,
+        "verifyMs": 266.2786390000001
+      },
+      {
+        "witnessMs": 67.10944900000004,
+        "proveMs": 629.0046219999999,
+        "verifyMs": 13.68322900000021
+      },
+      {
+        "witnessMs": 70.89079300000003,
+        "proveMs": 574.1817380000002,
+        "verifyMs": 12.896364000000176
+      },
+      {
+        "witnessMs": 63.66392099999939,
+        "proveMs": 580.7250610000001,
+        "verifyMs": 13.490732999999636
+      },
+      {
+        "witnessMs": 64.05414799999926,
+        "proveMs": 589.8285020000003,
+        "verifyMs": 12.563564000000042
+      },
+      {
+        "witnessMs": 66.57024300000012,
+        "proveMs": 604.5990009999996,
+        "verifyMs": 16.38679400000001
+      },
+      {
+        "witnessMs": 77.0841989999999,
+        "proveMs": 680.1173719999997,
+        "verifyMs": 22.039518999999927
+      },
+      {
+        "witnessMs": 83.92749399999957,
+        "proveMs": 732.6126480000003,
+        "verifyMs": 18.062479000000167
+      },
+      {
+        "witnessMs": 84.91427199999998,
+        "proveMs": 705.9421480000001,
+        "verifyMs": 17.68481900000006
+      },
+      {
+        "witnessMs": 71.64495500000157,
+        "proveMs": 667.3245069999994,
+        "verifyMs": 20.90180800000053
+      }
+    ],
+    "authorization": "external",
+    "proofJsonBytes": 724,
+    "publicSignals": 5,
+    "status": "verified"
+  }
+}

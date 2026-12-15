@@ -1,0 +1,74 @@
+[
+  {
+    "draws": 1,
+    "seats": 10,
+    "labels": 16,
+    "constraints": 5773,
+    "inputs": 32,
+    "outputs": 1
+  },
+  {
+    "draws": 2,
+    "seats": 10,
+    "labels": 16,
+    "constraints": 11547,
+    "inputs": 62,
+    "outputs": 1
+  },
+  {
+    "draws": 4,
+    "seats": 10,
+    "labels": 16,
+    "constraints": 23095,
+    "inputs": 122,
+    "outputs": 1
+  },
+  {
+    "draws": 8,
+    "seats": 10,
+    "labels": 16,
+    "constraints": 46191,
+    "inputs": 242,
+    "outputs": 1
+  },
+  {
+    "draws": 16,
+    "seats": 10,
+    "labels": 16,
+    "constraints": 92383,
+    "inputs": 482,
+    "outputs": 1
+  },
+  {
+    "draws": 8,
+    "seats": 10,
+    "labels": 64,
+    "constraints": 103023,
+    "inputs": 242,
+    "outputs": 1
+  },
+  {
+    "draws": 8,
+    "seats": 10,
+    "labels": 128,
+    "constraints": 178799,
+    "inputs": 242,
+    "outputs": 1
+  },
+  {
+    "draws": 8,
+    "seats": 16,
+    "labels": 16,
+    "constraints": 85519,
+    "inputs": 386,
+    "outputs": 1
+  },
+  {
+    "draws": 8,
+    "seats": 25,
+    "labels": 16,
+    "constraints": 220599,
+    "inputs": 602,
+    "outputs": 1
+  }
+]

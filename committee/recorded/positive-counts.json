@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "positive",
+    "draws": 1,
+    "seats": 10,
+    "labels": 16,
+    "constraints": 5028,
+    "inputs": 32,
+    "outputs": 1
+  },
+  {
+    "variant": "exact",
+    "draws": 1,
+    "seats": 10,
+    "labels": 16,
+    "constraints": 5773,
+    "inputs": 32,
+    "outputs": 1
+  },
+  {
+    "variant": "election",
+    "draws": 8,
+    "seats": 10,
+    "labels": 16,
+    "constraints": 46191,
+    "inputs": 242,
+    "outputs": 1
+  },
+  {
+    "variant": "positive",
+    "draws": 1,
+    "seats": 10,
+    "labels": 172,
+    "constraints": 22812,
+    "inputs": 32,
+    "outputs": 1
+  },
+  {
+    "variant": "exact",
+    "draws": 1,
+    "seats": 10,
+    "labels": 172,
+    "constraints": 28861,
+    "inputs": 32,
+    "outputs": 1
+  },
+  {
+    "variant": "election",
+    "draws": 8,
+    "seats": 10,
+    "labels": 172,
+    "constraints": 230895,
+    "inputs": 242,
+    "outputs": 1
+  }
+]

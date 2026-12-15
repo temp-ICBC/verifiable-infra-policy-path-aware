@@ -1,0 +1,14 @@
+{
+  "N": 10,
+  "k": 4,
+  "M": 1024,
+  "D": 5,
+  "constraints": 140582,
+  "public": 10,
+  "validWitness": true,
+  "matrixEntries": [
+    527626,
+    590477,
+    89667
+  ]
+}

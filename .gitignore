@@ -1,0 +1,31 @@
+# Local installations and test output
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.log
+.DS_Store
+/bench-kit/output/
+/build/
+/scion/
+/scion-evidence
+
+# Circuit compilation, local setup, and private witness material
+*.ptau
+*.zkey
+*.r1cs
+*.sym
+*.wasm
+*.wtns
+*_js/
+*_cpp/
+*.pem
+*.key
+.env
+.env.*
+/private/
+/ris-input/
+ris-*.json
+atlas-first-page.json

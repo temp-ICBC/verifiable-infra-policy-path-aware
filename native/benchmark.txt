@@ -1,0 +1,13 @@
+goos: linux
+goarch: amd64
+cpu: 13th Gen Intel(R) Core(TM) i7-13700H
+BenchmarkNativeNormalization-20       	     595	   2043917 ns/op	  192826 B/op	    3548 allocs/op
+BenchmarkNativeNormalization-20       	     475	   2133365 ns/op	  192827 B/op	    3548 allocs/op
+BenchmarkNativeNormalization-20       	     610	   1970586 ns/op	  192821 B/op	    3548 allocs/op
+BenchmarkNativeNormalization-20       	     591	   1839849 ns/op	  192822 B/op	    3548 allocs/op
+BenchmarkNativeNormalization-20       	     624	   1835711 ns/op	  192828 B/op	    3548 allocs/op
+BenchmarkNativeNormalizationTen-20    	     208	   7157891 ns/op	  625347 B/op	   10727 allocs/op
+BenchmarkNativeNormalizationTen-20    	     171	   6579480 ns/op	  625296 B/op	   10727 allocs/op
+BenchmarkNativeNormalizationTen-20    	     196	   6959784 ns/op	  625316 B/op	   10727 allocs/op
+BenchmarkNativeNormalizationTen-20    	     177	   6365694 ns/op	  625306 B/op	   10727 allocs/op
+BenchmarkNativeNormalizationTen-20    	     188	   5914257 ns/op	  625300 B/op	   10727 allocs/op

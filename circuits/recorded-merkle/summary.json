@@ -1,0 +1,152 @@
+{
+  "fixture": "integration/fixture and native/fixture",
+  "sameSignedNormalizedInputs": true,
+  "sameRosterCommitment": true,
+  "runs": 10,
+  "hardware": "13th Gen Intel(R) Core(TM) i7-13700H",
+  "node": "v22.10.0",
+  "merkleIssuance": {
+    "status": "authorized",
+    "treeAndSignMs": 4.668587000000002
+  },
+  "profiles": {
+    "dense": {
+      "circuit": "providers",
+      "compileMs": 1405.721583,
+      "setupMs": null,
+      "keyLoadMs": 10.863000000000056,
+      "samples": [
+        {
+          "witnessMs": 71.71879200000012,
+          "proveMs": 593.8975250000001,
+          "verifyMs": 262.038853
+        },
+        {
+          "witnessMs": 64.99172700000008,
+          "proveMs": 582.9613760000002,
+          "verifyMs": 15.610443999999916
+        },
+        {
+          "witnessMs": 66.21732699999984,
+          "proveMs": 585.3163880000006,
+          "verifyMs": 22.78693000000021
+        },
+        {
+          "witnessMs": 65.01974299999983,
+          "proveMs": 520.7634599999992,
+          "verifyMs": 12.87001600000076
+        },
+        {
+          "witnessMs": 54.96310699999958,
+          "proveMs": 526.2821639999993,
+          "verifyMs": 21.915702000000238
+        },
+        {
+          "witnessMs": 53.4143439999998,
+          "proveMs": 509.3869969999996,
+          "verifyMs": 26.318452000000434
+        },
+        {
+          "witnessMs": 72.31125299999985,
+          "proveMs": 507.9382369999994,
+          "verifyMs": 13.021929000000455
+        },
+        {
+          "witnessMs": 60.217757999999776,
+          "proveMs": 510.93567299999995,
+          "verifyMs": 15.945485999999619
+        },
+        {
+          "witnessMs": 75.2113790000003,
+          "proveMs": 545.9026119999999,
+          "verifyMs": 39.53910900000028
+        },
+        {
+          "witnessMs": 57.55271999999968,
+          "proveMs": 523.7468580000004,
+          "verifyMs": 24.609259000000748
+        }
+      ],
+      "authorization": "external",
+      "proofJsonBytes": 721,
+      "publicSignals": 5,
+      "status": "verified",
+      "r1csConstraints": 1533
+    },
+    "merkle": {
+      "circuit": "providers-merkle",
+      "status": "verified",
+      "compileMs": 2638.1749480000003,
+      "samples": [
+        {
+          "witnessMs": 82.93892499999993,
+          "proveMs": 797.6194129999999,
+          "verifyMs": 239.42922799999997
+        },
+        {
+          "witnessMs": 84.00622899999962,
+          "proveMs": 756.3799490000001,
+          "verifyMs": 13.475916000000325
+        },
+        {
+          "witnessMs": 92.95465499999955,
+          "proveMs": 791.0033439999997,
+          "verifyMs": 21.093611000000237
+        },
+        {
+          "witnessMs": 85.70782000000054,
+          "proveMs": 860.7415979999996,
+          "verifyMs": 17.693774000000303
+        },
+        {
+          "witnessMs": 112.2219099999993,
+          "proveMs": 814.6319350000003,
+          "verifyMs": 13.515671000000111
+        },
+        {
+          "witnessMs": 81.50703700000031,
+          "proveMs": 778.3629300000002,
+          "verifyMs": 12.405775999999605
+        },
+        {
+          "witnessMs": 87.79176000000007,
+          "proveMs": 849.240839,
+          "verifyMs": 12.214272000001074
+        },
+        {
+          "witnessMs": 86.70582900000045,
+          "proveMs": 759.7557750000014,
+          "verifyMs": 15.811800000001313
+        },
+        {
+          "witnessMs": 95.56994899999881,
+          "proveMs": 814.3630520000006,
+          "verifyMs": 21.666619999999966
+        },
+        {
+          "witnessMs": 78.54309900000044,
+          "proveMs": 760.0528429999995,
+          "verifyMs": 13.198174999999537
+        }
+      ],
+      "treeLeaves": 16,
+      "privateOpenings": 4,
+      "privateSiblingFields": 16,
+      "proofJsonBytes": 724,
+      "publicSignals": 5,
+      "r1csConstraints": 6537
+    }
+  },
+  "stageMediansMs": {
+    "dense": {
+      "witnessMs": 65.00573499999996,
+      "proveMs": 525.0145109999999,
+      "verifyMs": 22.351316000000224
+    },
+    "merkle": {
+      "witnessMs": 86.2068245000005,
+      "proveMs": 794.3113784999998,
+      "verifyMs": 14.663735500000712
+    }
+  }
+}

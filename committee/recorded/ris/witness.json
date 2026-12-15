@@ -1,0 +1,30 @@
+{
+  "N": 10,
+  "k": 4,
+  "M": 256,
+  "D": 5,
+  "constraints": 52178,
+  "public": 10,
+  "registeredRows": 739,
+  "usedLabels": 172,
+  "projection": "union-all",
+  "unitWeights": true,
+  "signaturesChecked": 0,
+  "positive": {
+    "maxLoad": 3,
+    "capBps": 3000,
+    "r1csChecked": true
+  },
+  "capViolation": {
+    "maxLoad": 4,
+    "capBps": 3000,
+    "witnessRejected": true,
+    "relaxedCapBps": 4000,
+    "relaxedR1csChecked": true
+  },
+  "modifiedMask": {
+    "staleBranchRejected": true,
+    "updatedR1csChecked": true,
+    "staleRootRejected": true
+  }
+}

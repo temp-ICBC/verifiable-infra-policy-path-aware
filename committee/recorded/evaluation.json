@@ -1,0 +1,625 @@
+{
+  "switches": [
+    {
+      "switched": 0,
+      "pass": 1,
+      "adaptive": 1,
+      "fixed": 1,
+      "bounded": 1,
+      "joint": 1,
+      "total": 1
+    },
+    {
+      "switched": 1,
+      "pass": 10,
+      "adaptive": 10,
+      "fixed": 10,
+      "bounded": 10,
+      "joint": 10,
+      "total": 10
+    },
+    {
+      "switched": 2,
+      "pass": 40,
+      "adaptive": 40,
+      "fixed": 39,
+      "bounded": 45,
+      "joint": 39,
+      "total": 45
+    },
+    {
+      "switched": 3,
+      "pass": 96,
+      "adaptive": 86,
+      "fixed": 80,
+      "bounded": 120,
+      "joint": 80,
+      "total": 120
+    },
+    {
+      "switched": 4,
+      "pass": 138,
+      "adaptive": 110,
+      "fixed": 95,
+      "bounded": 210,
+      "joint": 95,
+      "total": 210
+    },
+    {
+      "switched": 5,
+      "pass": 112,
+      "adaptive": 84,
+      "fixed": 66,
+      "bounded": 0,
+      "joint": 0,
+      "total": 252
+    },
+    {
+      "switched": 6,
+      "pass": 46,
+      "adaptive": 34,
+      "fixed": 25,
+      "bounded": 0,
+      "joint": 0,
+      "total": 210
+    },
+    {
+      "switched": 7,
+      "pass": 8,
+      "adaptive": 6,
+      "fixed": 4,
+      "bounded": 0,
+      "joint": 0,
+      "total": 120
+    },
+    {
+      "switched": 8,
+      "pass": 0,
+      "adaptive": 0,
+      "fixed": 0,
+      "bounded": 0,
+      "joint": 0,
+      "total": 45
+    },
+    {
+      "switched": 9,
+      "pass": 0,
+      "adaptive": 0,
+      "fixed": 0,
+      "bounded": 0,
+      "joint": 0,
+      "total": 10
+    },
+    {
+      "switched": 10,
+      "pass": 0,
+      "adaptive": 0,
+      "fixed": 0,
+      "bounded": 0,
+      "joint": 0,
+      "total": 1
+    }
+  ],
+  "rounds": [
+    0,
+    999
+  ],
+  "profiles": {
+    "ethereum": {
+      "baseline": {
+        "first": 259,
+        "strict": 922,
+        "fallback": 78,
+        "minSeatsAcrossStrictRounds": 35,
+        "maxSeatsAcrossStrictRounds": 120
+      },
+      "balanced": {
+        "first": 35,
+        "strict": 277,
+        "fallback": 723,
+        "minSeatsAcrossStrictRounds": 9,
+        "maxSeatsAcrossStrictRounds": 50
+      },
+      "bridge": {
+        "first": 0,
+        "strict": 0,
+        "fallback": 1000,
+        "minSeatsAcrossStrictRounds": 0,
+        "maxSeatsAcrossStrictRounds": 0
+      },
+      "timing": {
+        "order": [
+          [
+            "signed",
+            "authenticated",
+            "unbound"
+          ],
+          [
+            "authenticated",
+            "unbound",
+            "signed"
+          ],
+          [
+            "unbound",
+            "signed",
+            "authenticated"
+          ],
+          [
+            "signed",
+            "authenticated",
+            "unbound"
+          ],
+          [
+            "authenticated",
+            "unbound",
+            "signed"
+          ],
+          [
+            "unbound",
+            "signed",
+            "authenticated"
+          ],
+          [
+            "signed",
+            "authenticated",
+            "unbound"
+          ],
+          [
+            "authenticated",
+            "unbound",
+            "signed"
+          ],
+          [
+            "unbound",
+            "signed",
+            "authenticated"
+          ]
+        ],
+        "samples": {
+          "signedStubMs": [
+            31.15,
+            108.946,
+            82.007,
+            65.84,
+            33.399,
+            39.204,
+            30.607,
+            73.157,
+            70.72
+          ],
+          "signedVerifyMs": [
+            6.788,
+            13.299,
+            5.776,
+            4.856,
+            5.2,
+            8.04,
+            5.49,
+            4.894,
+            4.664
+          ],
+          "applicationPrepMs": [
+            492.277,
+            585.842,
+            559.248,
+            467.237,
+            679.708,
+            489.114,
+            443.436,
+            462.287,
+            414.435
+          ],
+          "serviceIssueMs": [
+            2090.164,
+            2207.673,
+            2391.188,
+            2342.957,
+            2604.873,
+            2348.488,
+            2188.26,
+            2288.08,
+            2368.072
+          ],
+          "authenticatedIssueMs": [
+            2582.441,
+            2793.515,
+            2950.436,
+            2810.194,
+            3284.582,
+            2837.602,
+            2631.696,
+            2750.367,
+            2782.507
+          ],
+          "authenticatedVerifyMs": [
+            671.327,
+            841.975,
+            809.573,
+            1011.078,
+            895.485,
+            696.902,
+            1069.561,
+            787.147,
+            921.695
+          ],
+          "unboundIssueMs": [
+            1276.317,
+            1331.482,
+            1394.575,
+            1367.231,
+            1224.995,
+            1237.555,
+            1369.831,
+            1359.93,
+            1125.344
+          ],
+          "unboundVerifyMs": [
+            887.321,
+            774.049,
+            954.308,
+            1005.432,
+            835.504,
+            695.73,
+            795.755,
+            855.4,
+            758.862
+          ]
+        },
+        "median": {
+          "signedStubMs": 65.84,
+          "signedVerifyMs": 5.49,
+          "applicationPrepMs": 489.114,
+          "serviceIssueMs": 2342.957,
+          "authenticatedIssueMs": 2793.515,
+          "authenticatedVerifyMs": 841.975,
+          "unboundIssueMs": 1331.482,
+          "unboundVerifyMs": 835.504
+        }
+      }
+    },
+    "solana": {
+      "baseline": {
+        "first": 266,
+        "strict": 903,
+        "fallback": 97,
+        "minSeatsAcrossStrictRounds": 43,
+        "maxSeatsAcrossStrictRounds": 119
+      },
+      "balanced": {
+        "first": 38,
+        "strict": 298,
+        "fallback": 702,
+        "minSeatsAcrossStrictRounds": 10,
+        "maxSeatsAcrossStrictRounds": 57
+      },
+      "bridge": {
+        "first": 0,
+        "strict": 0,
+        "fallback": 1000,
+        "minSeatsAcrossStrictRounds": 0,
+        "maxSeatsAcrossStrictRounds": 0
+      },
+      "timing": {
+        "order": [
+          [
+            "signed",
+            "authenticated",
+            "unbound"
+          ],
+          [
+            "authenticated",
+            "unbound",
+            "signed"
+          ],
+          [
+            "unbound",
+            "signed",
+            "authenticated"
+          ],
+          [
+            "signed",
+            "authenticated",
+            "unbound"
+          ],
+          [
+            "authenticated",
+            "unbound",
+            "signed"
+          ],
+          [
+            "unbound",
+            "signed",
+            "authenticated"
+          ],
+          [
+            "signed",
+            "authenticated",
+            "unbound"
+          ],
+          [
+            "authenticated",
+            "unbound",
+            "signed"
+          ],
+          [
+            "unbound",
+            "signed",
+            "authenticated"
+          ]
+        ],
+        "samples": {
+          "signedStubMs": [
+            27.199,
+            84.319,
+            61.163,
+            66.849,
+            70.127,
+            65.826,
+            75.946,
+            70.343,
+            74.336
+          ],
+          "signedVerifyMs": [
+            4.933,
+            11.016,
+            4.851,
+            5.58,
+            4.87,
+            5.05,
+            4.71,
+            6.378,
+            6.138
+          ],
+          "applicationPrepMs": [
+            398.675,
+            514.962,
+            714.791,
+            480.829,
+            438.422,
+            455.277,
+            429.422,
+            569.666,
+            489.946
+          ],
+          "serviceIssueMs": [
+            2159.657,
+            2127.315,
+            2441.419,
+            2171.457,
+            2184.774,
+            2191.438,
+            1959.339,
+            2360.777,
+            2344.399
+          ],
+          "authenticatedIssueMs": [
+            2558.332,
+            2642.277,
+            3156.21,
+            2652.285,
+            2623.196,
+            2646.715,
+            2388.761,
+            2930.443,
+            2834.345
+          ],
+          "authenticatedVerifyMs": [
+            663.081,
+            775.257,
+            754.87,
+            673.838,
+            1094.87,
+            764.32,
+            749.242,
+            859.912,
+            734.645
+          ],
+          "unboundIssueMs": [
+            1221.792,
+            1243.569,
+            1508.822,
+            1424.204,
+            1302.006,
+            1204.12,
+            1305.049,
+            1449.846,
+            1112.967
+          ],
+          "unboundVerifyMs": [
+            780.444,
+            742.16,
+            717.487,
+            658.595,
+            765.112,
+            755.239,
+            775.251,
+            760.529,
+            688.884
+          ]
+        },
+        "median": {
+          "signedStubMs": 70.127,
+          "signedVerifyMs": 5.05,
+          "applicationPrepMs": 480.829,
+          "serviceIssueMs": 2184.774,
+          "authenticatedIssueMs": 2646.715,
+          "authenticatedVerifyMs": 754.87,
+          "unboundIssueMs": 1302.006,
+          "unboundVerifyMs": 755.239
+        }
+      }
+    },
+    "sui": {
+      "baseline": {
+        "first": 315,
+        "strict": 944,
+        "fallback": 56,
+        "minSeatsAcrossStrictRounds": 44,
+        "maxSeatsAcrossStrictRounds": 123
+      },
+      "balanced": {
+        "first": 39,
+        "strict": 275,
+        "fallback": 725,
+        "minSeatsAcrossStrictRounds": 8,
+        "maxSeatsAcrossStrictRounds": 54
+      },
+      "bridge": {
+        "first": 0,
+        "strict": 0,
+        "fallback": 1000,
+        "minSeatsAcrossStrictRounds": 0,
+        "maxSeatsAcrossStrictRounds": 0
+      },
+      "timing": {
+        "order": [
+          [
+            "signed",
+            "authenticated",
+            "unbound"
+          ],
+          [
+            "authenticated",
+            "unbound",
+            "signed"
+          ],
+          [
+            "unbound",
+            "signed",
+            "authenticated"
+          ],
+          [
+            "signed",
+            "authenticated",
+            "unbound"
+          ],
+          [
+            "authenticated",
+            "unbound",
+            "signed"
+          ],
+          [
+            "unbound",
+            "signed",
+            "authenticated"
+          ],
+          [
+            "signed",
+            "authenticated",
+            "unbound"
+          ],
+          [
+            "authenticated",
+            "unbound",
+            "signed"
+          ],
+          [
+            "unbound",
+            "signed",
+            "authenticated"
+          ]
+        ],
+        "samples": {
+          "signedStubMs": [
+            27.104,
+            63.881,
+            68.207,
+            61.755,
+            75.406,
+            65.614,
+            73.82,
+            64.303,
+            102.692
+          ],
+          "signedVerifyMs": [
+            6.777,
+            4.848,
+            4.812,
+            5.781,
+            4.844,
+            5.07,
+            5.448,
+            4.86,
+            12.051
+          ],
+          "applicationPrepMs": [
+            426.443,
+            538.899,
+            403.635,
+            626.778,
+            434.744,
+            433.024,
+            409.524,
+            477.75,
+            504.792
+          ],
+          "serviceIssueMs": [
+            2142.124,
+            2286.861,
+            2061.242,
+            2345.49,
+            2229.379,
+            2229.287,
+            2299.433,
+            2280.015,
+            2252.987
+          ],
+          "authenticatedIssueMs": [
+            2568.567,
+            2825.761,
+            2464.876,
+            2972.267,
+            2664.123,
+            2662.311,
+            2708.956,
+            2757.765,
+            2757.779
+          ],
+          "authenticatedVerifyMs": [
+            634.764,
+            794.972,
+            773.941,
+            747.605,
+            629.911,
+            806.266,
+            785.739,
+            702.916,
+            686.041
+          ],
+          "unboundIssueMs": [
+            1164.183,
+            1309.921,
+            1319.646,
+            1384.378,
+            1275.721,
+            1276.731,
+            1188.272,
+            1181.712,
+            1352.667
+          ],
+          "unboundVerifyMs": [
+            777.232,
+            754.784,
+            778.796,
+            718.553,
+            725.352,
+            707.528,
+            770.891,
+            707.624,
+            702.641
+          ]
+        },
+        "median": {
+          "signedStubMs": 65.614,
+          "signedVerifyMs": 5.07,
+          "applicationPrepMs": 434.744,
+          "serviceIssueMs": 2252.987,
+          "authenticatedIssueMs": 2708.956,
+          "authenticatedVerifyMs": 747.605,
+          "unboundIssueMs": 1276.731,
+          "unboundVerifyMs": 725.352
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "bundleSha256": "c9eb0a932ce9bfdadd74d31b1530a067245720b2075f8a024bc42b64d77da25b",
+  "repeats": 30,
+  "rowsMs": [
+    {
+      "hundredCached": 1406.438067,
+      "tenCached": 128.930475,
+      "tenUncached": 1087.143485
+    },
+    {
+      "hundredCached": 2838.518881,
+      "tenCached": 359.323964,
+      "tenUncached": 2246.280809
+    },
+    {
+      "hundredCached": 2823.764311,
+      "tenCached": 269.973456,
+      "tenUncached": 3144.259769
+    },
+    {
+      "hundredCached": 3111.334726,
+      "tenCached": 360.800797,
+      "tenUncached": 3377.92141
+    },
+    {
+      "hundredCached": 3143.051201,
+      "tenCached": 173.632802,
+      "tenUncached": 2120.034191
+    },
+    {
+      "hundredCached": 1801.680848,
+      "tenCached": 274.88588,
+      "tenUncached": 1670.786905
+    },
+    {
+      "hundredCached": 3295.58478,
+      "tenCached": 233.512439,
+      "tenUncached": 2556.279359
+    },
+    {
+      "hundredCached": 2456.885249,
+      "tenCached": 442.021432,
+      "tenUncached": 2916.594996
+    },
+    {
+      "hundredCached": 3784.76654,
+      "tenCached": 382.848504,
+      "tenUncached": 3235.022753
+    },
+    {
+      "hundredCached": 3309.429987,
+      "tenCached": 367.872855,
+      "tenUncached": 3266.103821
+    },
+    {
+      "hundredCached": 3307.111906,
+      "tenCached": 389.006195,
+      "tenUncached": 3243.760911
+    },
+    {
+      "hundredCached": 4279.643279,
+      "tenCached": 360.783403,
+      "tenUncached": 2788.038765
+    },
+    {
+      "hundredCached": 1346.705067,
+      "tenCached": 192.632702,
+      "tenUncached": 1325.673812
+    },
+    {
+      "hundredCached": 2897.441003,
+      "tenCached": 204.454901,
+      "tenUncached": 2464.257733
+    },
+    {
+      "hundredCached": 1475.302758,
+      "tenCached": 192.946221,
+      "tenUncached": 2139.7997
+    },
+    {
+      "hundredCached": 1347.154171,
+      "tenCached": 135.970452,
+      "tenUncached": 1532.115634
+    },
+    {
+      "hundredCached": 1520.567554,
+      "tenCached": 122.76699,
+      "tenUncached": 1362.013637
+    },
+    {
+      "hundredCached": 1155.337034,
+      "tenCached": 196.981805,
+      "tenUncached": 1525.043867
+    },
+    {
+      "hundredCached": 1831.310284,
+      "tenCached": 142.667751,
+      "tenUncached": 1692.916472
+    },
+    {
+      "hundredCached": 1462.466486,
+      "tenCached": 168.710772,
+      "tenUncached": 1211.956338
+    },
+    {
+      "hundredCached": 1220.617464,
+      "tenCached": 122.115064,
+      "tenUncached": 1414.635016
+    },
+    {
+      "hundredCached": 1679.731116,
+      "tenCached": 167.427794,
+      "tenUncached": 1392.786494
+    },
+    {
+      "hundredCached": 1466.245601,
+      "tenCached": 169.947231,
+      "tenUncached": 1997.032548
+    },
+    {
+      "hundredCached": 1393.254032,
+      "tenCached": 140.425918,
+      "tenUncached": 1479.034407
+    },
+    {
+      "hundredCached": 1434.498024,
+      "tenCached": 142.02306,
+      "tenUncached": 1441.390489
+    },
+    {
+      "hundredCached": 2306.490795,
+      "tenCached": 182.251471,
+      "tenUncached": 1472.074087
+    },
+    {
+      "hundredCached": 1550.14218,
+      "tenCached": 147.945539,
+      "tenUncached": 1619.507119
+    },
+    {
+      "hundredCached": 1361.123814,
+      "tenCached": 136.161423,
+      "tenUncached": 1417.953893
+    },
+    {
+      "hundredCached": 1552.144148,
+      "tenCached": 159.956745,
+      "tenUncached": 1479.254811
+    },
+    {
+      "hundredCached": 2173.337806,
+      "tenCached": 267.721993,
+      "tenUncached": 1491.756929
+    }
+  ],
+  "stage": "native",
+  "summaryMs": {
+    "hundredCached": {
+      "median": 1740.706,
+      "p10": 1347.109,
+      "p90": 3307.344
+    },
+    "tenCached": {
+      "median": 187.442,
+      "p10": 135.266,
+      "p90": 369.37
+    },
+    "tenUncached": {
+      "median": 1645.147,
+      "p10": 1358.38,
+      "p90": 3235.897
+    }
+  },
+  "system": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+    "go": "go1.26.4",
+    "kernel": "6.8.0-155-generic",
+    "machine": "x86_64",
+    "nativeSha256": "97a18a3b5908ed6ad89f9158d0f2fa2b34e4eeb9fbe1226d73137e42e978d8e4",
+    "os": "Linux",
+    "python": "3.12.3"
+  }
+}

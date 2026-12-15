@@ -1,0 +1,2 @@
+# The checkpoint replay checks hashes of the circuit source and fixture bytes.
+* text=auto eol=lf
